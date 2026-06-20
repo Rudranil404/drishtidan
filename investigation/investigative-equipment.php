@@ -77,7 +77,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Equipment 1"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/daytona-info.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/daytona-info-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
             </div>
 
@@ -85,7 +85,7 @@ session_start();
             <div class="equipment-node" id="node-eq2">
                 <div class="hover-btns btns-above">
                     <a href="know-more/icare-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/icare-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Equipment 2"></div>
                 <h4 class="equipment-title title-right">ICARE TONOMETERY</h4>
@@ -97,7 +97,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Equipment 3"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/nd-yag-laser.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/nd-yag-laser-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
             </div>
 
@@ -105,7 +105,7 @@ session_start();
             <div class="equipment-node" id="node-eq4">
                 <div class="hover-btns btns-above">
                     <a href="know-more/nct-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/nct-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Equipment 4"></div>
                 <h4 class="equipment-title title-right">NON CONTACT TONOMETERY</h4>
@@ -117,7 +117,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Equipment 5"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/oct-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/oct-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
             </div>
 
@@ -125,7 +125,7 @@ session_start();
             <div class="equipment-node" id="node-eq6">
                 <div class="hover-btns btns-above">
                     <a href="know-more/perimetry-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/perimetry-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Equipment 6"></div>
                 
@@ -138,7 +138,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Equipment 7"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/3netra-neo-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/3netra-neo-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
             </div>
 
@@ -146,7 +146,7 @@ session_start();
             <div class="equipment-node" id="node-eq8">
                 <div class="hover-btns btns-above">
                     <a href="know-more/retina-laser-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/retina-laser-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Equipment 8"></div>
                 <h4 class="equipment-title title-below">RETINA LASER</h4>
@@ -158,7 +158,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Equipment 9"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/bscan-equipment.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="#" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    <a href="media-pages/bscan-equipment-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
                 </div>
             </div>
 
