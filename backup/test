@@ -1,0 +1,377 @@
+/* ==========================================================================
+   Services Interactive Pathway Styling (Vertical Layout, Blur, Hover Buttons)
+   ========================================================================== */
+
+body {
+    /* Removed conflicting body background, let the section handle it */
+    background-color: #f8f9fa; 
+}
+
+/* ==========================================================================
+   1. Background Full Length & Blur Environment
+   ========================================================================== */
+.services-interactive-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: auto; /* Ensures it stretches down with the vertical content */
+    overflow: hidden;
+    padding-top: 40px;
+    padding-bottom: 120px;
+    font-family: 'Poppins', sans-serif;
+    
+    /* Fixed Background Setup */
+    background-image: url('../../images/services/bg.jpeg');
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps bg anchored while scrolling full length */
+    transition: filter 0.4s ease;
+}
+
+/* The semi-transparent white overlay */
+.services-interactive-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.6); 
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+/* Blur overlay activated via JS */
+.blur-overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    background: rgba(0, 0, 0, 0);
+    z-index: 2;
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.services-interactive-section.is-focused .blur-overlay {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.3); /* Darkens slightly to make popup pop */
+}
+
+.services-header {
+    position: relative;
+    z-index: 5;
+}
+
+/* ==========================================================================
+   2. Vertical Pathway & Node Circle Sizing
+   ========================================================================== */
+.pathway-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* Constrain width for vertical layout */
+    height: 1400px; /* Fixed vertical height */
+    margin: 0 auto;
+    z-index: 5;
+    transition: all 0.4s ease;
+}
+
+/* Sibling blur effect */
+.pathway-container.focus-mode .service-node:not(.active-node) {
+    filter: blur(8px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.pathway-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Individual Node */
+.service-node {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.node-circle {
+    width: 150px; /* INCREASED from 110px */
+    height: 150px; /* INCREASED from 110px */
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid #ffffff; /* Thicker border */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.node-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.node-label {
+    margin-top: 15px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #1c225c;
+    text-align: center;
+    text-transform: uppercase;
+    max-width: 160px;
+    line-height: 1.3;
+    background: rgba(255,255,255,0.8); /* Added slight bg for readability over the vertical line */
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+/* Vertical Node Positions (Zig-Zag down the path) */
+#node-optometry { top: 0%; left: 48%; }
+#node-diabetic  { top: 28%; left: 45%; }
+#node-glaucoma  { top: 52%; left: 25%; }
+#node-macular   { top: 90%; left: 45%; }
+
+/* --- HOVER MECHANICS (Desktop) --- */
+@media (min-width: 992px) {
+    .service-node:hover {
+        z-index: 100; 
+        transform: translateY(-8px) scale(1.02) !important;
+        transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .service-node:hover .node-circle {
+        border-color: #3bb2c1;
+        box-shadow: 0 0 0 6px rgba(59, 178, 193, 0.2), 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+    .service-node:hover .node-circle img {
+        transform: scale(1.1);
+    }
+
+    .service-node:hover .service-popup {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+/* ==========================================================================
+   3. New Popup Layout & Expanding Floating Buttons
+   ========================================================================== */
+.service-popup {
+    position: absolute;
+    top: 50%;
+    left: 130%; 
+    transform: translateY(-50%) translateX(15px);
+    width: 480px; /* Slightly wider to accommodate external buttons */
+    display: flex;
+    align-items: flex-start;
+    gap: 15px; /* Space between text box and buttons */
+    opacity: 0;
+    pointer-events: none; 
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+}
+
+.hover-bridge {
+    position: absolute;
+    top: -30px;
+    bottom: -30px;
+    left: -40px; 
+    width: 40px;
+    background: transparent;
+}
+
+/* Move the white background styling to the inner box */
+.popup-content-box {
+    background: #e8f8fa; 
+    border: 3px solid #ffffff; 
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    flex: 1;
+    position: relative;
+}
+
+/* Reverse layout for left-opening nodes */
+.service-node.open-left .service-popup {
+    left: auto;
+    right: 130%;
+    transform: translateY(-50%) translateX(-15px);
+    flex-direction: row-reverse; /* Puts buttons on the left side */
+}
+.service-node.open-left .service-popup .hover-bridge {
+    left: auto;
+    right: -40px;
+}
+
+/* Move Speech Bubble Triangles to the content-box */
+.popup-content-box::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -15px; 
+    margin-top: -12px;
+    border-width: 12px 14px 12px 0;
+    border-style: solid;
+    border-color: transparent #ffffff transparent transparent;
+}
+.popup-content-box::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -11px; 
+    margin-top: -9px;
+    border-width: 9px 11px 9px 0;
+    border-style: solid;
+    border-color: transparent #e8f8fa transparent transparent; 
+    z-index: 1;
+}
+
+/* Reverse Triangles for left-opening nodes */
+.service-node.open-left .popup-content-box::after {
+    left: auto; right: -15px;
+    border-width: 12px 0 12px 14px;
+    border-color: transparent transparent transparent #ffffff;
+}
+.service-node.open-left .popup-content-box::before {
+    left: auto; right: -11px;
+    border-width: 9px 0 9px 11px;
+    border-color: transparent transparent transparent #e8f8fa;
+}
+
+/* Typography inside the Popup */
+.popup-title {
+    color: #1c225c;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.popup-desc {
+    color: #1c225c;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* --- The Magic Expanding Buttons --- */
+.popup-actions-floating {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 10px; /* Align with top of text box */
+}
+
+.floating-btn {
+    display: flex;
+    align-items: center;
+    background: #333b8a; /* Deep Navy from image */
+    color: #ffffff;
+    height: 52px;
+    width: 52px; /* Starts as a perfect circle */
+    border-radius: 30px;
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    overflow: hidden;
+    transition: width 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), background 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    white-space: nowrap;
+}
+
+.floating-btn .icon-wrapper {
+    min-width: 48px; /* Fixed width to keep icon centered perfectly while collapsed */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-btn i {
+    font-size: 22px;
+}
+
+.floating-btn .btn-text {
+    opacity: 0;
+    font-weight: 600;
+    font-size: 14px;
+    padding-right: 18px;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+}
+
+/* Hover Mechanics */
+.floating-btn:hover {
+    width: 200px; /* Expands to reveal text */
+    background: #3bb2c1; /* Brand Teal */
+    color: #ffffff;
+}
+
+.floating-btn:hover .btn-text {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0.1s; /* Slight delay for smooth reveal */
+}
+
+/* ==========================================================================
+   4. Entrance Animations (Kept from Original)
+   ========================================================================== */
+@keyframes fadeDown {
+    0% { opacity: 0; transform: translateY(-40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.services-header {
+    opacity: 0;
+    animation: fadeDown 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s forwards;
+}
+
+/* Adjusted for vertical clipping */
+@keyframes drawPathVertical {
+    0% { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(-30px); }
+    100% { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+
+@keyframes waterFlow {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -120; }
+}
+
+/* Apply animations to the SVG Line */
+.animated-path {
+    opacity: 0;
+    animation: drawPathVertical 2s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s forwards,
+               waterFlow 4s linear infinite 2.5s; /* Starts flowing after drawing */
+}
+
+@keyframes nodePopIn {
+    0% { opacity: 0; transform: translateY(50px) scale(0.7); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.service-node {
+    opacity: 0; 
+    animation: nodePopIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Node Delays */
+#node-optometry   { animation-delay: 0.5s; }
+#node-diabetic    { animation-delay: 0.65s; }
+#node-glaucoma    { animation-delay: 0.8s; }
+#node-macular     { animation-delay: 0.95s; }

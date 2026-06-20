@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Non Contact Tonometry Specific Styles (Violet & Indigo Theme)
+   ========================================================================== */
+
+/* Typography & Base Variables */
+.equipment-info-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --dt-primary: #2a1b3d;   /* Deep Violet / Navy Replacement */
+    --dt-teal: #8a2be2;      /* Vibrant Blue-Violet / Teal Replacement */
+    --dt-body: #594f63;      /* Muted Violet Gray / Body Text */
+    --dt-tint: #f5f3f7;      /* Soft Lilac Tint / Background */
+    --dt-text: #511885;      /* Darker Violet for Highlights */
+}
+
+/* Base Classes */
+.color-primary { color: var(--dt-primary) !important; }
+.color-teal { color: var(--dt-teal) !important; }
+.color-body { color: var(--dt-body) !important; }
+
+/* Proper targeting to color paragraphs inside elements with .color-body */
+.color-body p, 
+.color-body li {
+    color: var(--dt-body) !important; 
+}
+
+/* Wrapper & Background */
+.content-wrapper {
+    background-color: var(--dt-tint);
+    min-height: calc(100vh - 200px); 
+}
+
+.custom-container {
+    max-width: 1200px;
+}
+
+/* Hero Section */
+.equipment-badge {
+    display: inline-block;
+    background: rgba(138, 43, 226, 0.1); /* Adjusted to match Violet */
+    color: var(--dt-teal);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.relative-image-container {
+    position: relative;
+    padding: 20px;
+}
+
+.image-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 40px;
+    bottom: 40px;
+    background: linear-gradient(135deg, var(--dt-teal), #c47aff);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.15;
+}
+
+.main-img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(138, 43, 226, 0.2) !important;
+}
+
+/* Info Cards */
+.info-card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.border-top-teal {
+    border-top: 5px solid var(--dt-teal) !important;
+}
+
+.border-top-primary {
+    border-top: 5px solid var(--dt-primary) !important;
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.custom-list li::before {
+    content: '\f058'; /* FontAwesome check-circle */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 14px;
+}
+
+/* Procedure Section */
+.procedure-box {
+    border: 1px solid rgba(0,0,0,0.05);
+    border-left: 5px solid var(--dt-primary);
+}
+
+.procedure-list {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.procedure-list li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+}
+
+.procedure-list li::marker {
+    color: var(--dt-teal);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Bengali Section */
+.bengali-card {
+    background: linear-gradient(135deg, var(--dt-primary), #412b63);
+    position: relative;
+}
+
+.relative-overflow {
+    overflow: hidden;
+}
+
+.bengali-card::before {
+    content: '';
+    position: absolute;
+    right: -100px;
+    top: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--dt-teal) 0%, transparent 70%);
+    opacity: 0.4;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.text-info {
+    color: #c47aff !important; /* Lighter violet for dark background readability */
+}
+
+.bengali-list {
+    padding-left: 20px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.9);
+}
+
+.bengali-list li {
+    margin-bottom: 10px;
+}

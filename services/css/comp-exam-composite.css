@@ -1,0 +1,153 @@
+/* --- Base Styling (Desktop & Default) --- */
+.detail-page-content {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #000;
+    padding-bottom: 60px;
+}
+
+.breadcrumb-link {
+    display: inline-block;
+    color: #3bb2c1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+    color: #2b3384;
+}
+
+.main-article-title {
+    font-size: 2.8rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.intro-text {
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+    line-height: 1.6;
+}
+
+.article-text {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.article-text strong {
+    font-weight: bold;
+}
+
+.bengali-text {
+    font-family: 'Poppins', sans-serif; 
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-top: 30px;
+    text-align: justify;
+}
+
+.image-composition {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-composition img {
+    max-width: 100%;
+    height: auto;
+}
+
+.page-transition {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInSlideUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes fadeInSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   Mobile & Tablet Responsiveness
+   ========================================================================== */
+
+/* Tablets and large phones */
+@media (max-width: 991px) {
+    .image-composition {
+        min-height: 300px; 
+        margin-bottom: 30px;
+    }
+    .main-article-title {
+        font-size: 2.4rem;
+    }
+}
+
+/* Standard Mobile Phones */
+@media (max-width: 768px) {
+    .detail-page-content {
+        padding-bottom: 40px;
+    }
+    
+    .breadcrumb-link {
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+
+    .main-article-title {
+        font-size: 2rem; 
+        margin-bottom: 20px;
+    }
+
+    .intro-text {
+        font-size: 1rem;
+        margin-bottom: 35px;
+    }
+
+    .article-text {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+
+    .bengali-text {
+        font-size: 0.9rem;
+        margin-top: 25px;
+    }
+
+    .image-composition {
+        min-height: auto; /* Allows the image to dictate height entirely on mobile */
+        margin-bottom: 25px;
+    }
+}
+
+/* Extra Small Phones (e.g., iPhone SE) */
+@media (max-width: 480px) {
+    .main-article-title {
+        font-size: 1.7rem; 
+    }
+    
+    .intro-text {
+        font-size: 0.95rem;
+        text-align: left; /* Sometimes left-align is easier to read on very narrow screens than center */
+    }
+    
+    .article-text, .bengali-text {
+        text-align: left; /* Justified text can create awkward "rivers" of white space on tiny screens */
+    }
+}

@@ -1,0 +1,153 @@
+/* ==========================================================================
+   Perimetry Specific Styles (Midnight Blue & Luminous Cyan Theme)
+   Strict Rule: No Black Color
+   ========================================================================== */
+
+/* Typography & Base Variables */
+.equipment-info-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --dt-primary: #0f3057;   /* Deep Midnight Blue */
+    --dt-teal: #008891;      /* Cerulean / Luminous Cyan */
+    --dt-body: #2c5f72;      /* Slate Blue Gray Text */
+    --dt-tint: #f2f9f9;      /* Very Soft Cyan-Tinted White Background */
+    --dt-shadow: rgba(15, 48, 87, 0.08); /* Midnight Blue based shadow */
+    --dt-shadow-hover: rgba(0, 136, 145, 0.2); /* Cyan based hover shadow */
+}
+
+/* Base Classes */
+.color-primary { color: var(--dt-primary) !important; }
+.color-teal { color: var(--dt-teal) !important; }
+.color-body { color: var(--dt-body) !important; }
+.bg-tint { background-color: #ffffff !important; }
+
+/* Proper targeting to color paragraphs inside elements with .color-body */
+.color-body p, 
+.color-body li {
+    color: var(--dt-body) !important; 
+}
+
+/* Shadows strictly avoiding black */
+.shadow-custom {
+    box-shadow: 0 4px 15px var(--dt-shadow) !important;
+}
+
+.border-bottom-custom {
+    border-bottom: 1px solid rgba(15, 48, 87, 0.1) !important;
+}
+
+/* Wrapper & Background */
+.content-wrapper {
+    background-color: var(--dt-tint);
+    min-height: calc(100vh - 200px); 
+}
+
+.custom-container {
+    max-width: 1200px;
+}
+
+/* Hero Section */
+.equipment-badge {
+    display: inline-block;
+    background: rgba(0, 136, 145, 0.15); 
+    color: var(--dt-teal);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.relative-image-container {
+    position: relative;
+    padding: 20px;
+}
+
+.image-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 40px;
+    bottom: 40px;
+    background: linear-gradient(135deg, var(--dt-teal), #43c1c9);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.2;
+}
+
+.main-img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px var(--dt-shadow-hover) !important;
+}
+
+/* Info Cards */
+.info-card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(15, 48, 87, 0.05); /* Blue based border */
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px var(--dt-shadow-hover) !important;
+}
+
+.border-top-teal {
+    border-top: 5px solid var(--dt-teal) !important;
+}
+
+.border-top-primary {
+    border-top: 5px solid var(--dt-primary) !important;
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.custom-list li::before {
+    content: '\f058'; /* FontAwesome check-circle */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 14px;
+}
+
+/* Procedure Section */
+.procedure-box {
+    border: 1px solid rgba(15, 48, 87, 0.05);
+    border-left: 5px solid var(--dt-primary);
+}
+
+.procedure-list {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.procedure-list li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+}
+
+.procedure-list li::marker {
+    color: var(--dt-teal);
+    font-weight: bold;
+    font-size: 1.1rem;
+}

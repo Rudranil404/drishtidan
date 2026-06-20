@@ -1,0 +1,1404 @@
+/* --- Core Styling Definitions --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+    background-color: #ffffff;
+}
+
+.text-primary {
+    color: #2b3384 !important;
+}
+
+.text-info {
+    color: #3bb2c1 !important; /* Adjusted to match light blue brand color */
+}
+
+.text-dark-blue {
+    color: #4b4c8a;
+}
+
+.bg-primary {
+    background-color: #2b3384 !important;
+}
+
+.bg-white {
+    background-color: #ffffff !important;
+}
+
+.btn-info {
+    background-color: #3bb2c1;
+    border-color: #3bb2c1;
+}
+.btn-info:hover {
+    background-color: #2ea0af;
+    border-color: #2ea0af;
+}
+.btn-outline-info {
+    color: #3bb2c1;
+    border-color: #3bb2c1;
+}
+.btn-outline-info:hover {
+    background-color: #2b3384;
+    color: #fff;
+    border-color: #4b4c8a;
+}
+
+/* --- Fixed Top Header Branding --- */
+.header-top {
+    background-color: #ffffff;
+}
+
+.main-logo {
+    height: 85px;
+    width: auto;
+    display: block;
+}
+.icon {
+    height: 65px;
+    width: auto;
+    display: block;
+}
+@media (max-width: 768px) {
+    .logo-container, .header-contact {
+        width: 100%;
+        text-align: center !important;
+    }
+    .header-contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header-contact .d-flex {
+        justify-content: center !important;
+    }
+}
+
+.contact-text {
+    color: #4b4c8a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-icon {
+    color: #3bb2c1;
+    font-size: 15px;
+}
+
+.btn-contact-pill {
+    color: #4b4c8a;
+    border: 1px solid #7dd0da;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    background-color: transparent;
+    transition: all 0.2s ease-in-out;
+}
+.btn-contact-pill:hover {
+    background-color: #4b4c8a;
+    color: white;
+    border-color: #4b4c8a;
+}
+
+/* --- Sticky Custom Layout Navbar --- */
+.custom-navbar {
+    background-color: #2b3384;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1050;
+    transition: all 0.3s ease-in-out;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.custom-navbar.scrolled {
+    background-color: #1c225c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.custom-navbar .navbar-nav {
+    gap: 5px;
+}
+
+.custom-navbar .nav-link {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    transition: color 0.2s;
+}
+.custom-navbar .nav-link:hover {
+    color: #7dd0da !important;
+}
+
+/* --- Banner Structure --- */
+.hero-section {
+    height: 95vh;
+    min-height: 380px;
+    background: #050b14;
+    position: relative;
+}
+
+.hero-section .carousel-inner,
+.hero-section .carousel-item {
+    height: 100% !important;
+}
+
+.hero-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: right center;
+    opacity: 0.9;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(90deg, rgba(5, 11, 20, 0.55) 0%, transparent 75%);
+    z-index: 2;
+}
+
+.hero-content-wrapper {
+    z-index: 5;
+    transform: translate(-50%, -45%) !important; 
+    width: 100% !important;
+}
+
+@media (min-width: 992px) {
+    .text-container-shift {
+        padding-left: 12% !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    .text-container-shift {
+        padding-left: 15% !important;
+    }
+}
+
+.hero-subtitle {
+    color: #dedede;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-top: 30%;
+}
+
+.hero-title {
+    color: #ffffff;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    z-index: 10;
+    width: 5%;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 0.9;
+}
+
+/* --- Floating Dual-Card Layout Match --- */
+.floating-cards-container {
+    margin-top: -95px !important;
+    position: relative;
+    z-index: 30;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+.border-details {
+    background-color: #ffffff;
+    border-radius: 4px;
+    max-width: 580px;
+    margin: 0 auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.floating-card-item {
+    background: #ffffff;
+    border: none;
+    border-radius: 0;
+    padding: 35px 15px;
+    text-decoration: none;
+    transition: background-color 0.25s ease-in-out;
+}
+
+.floating-card-item.border-end {
+    border-right: 1px solid #eaeaea !important;
+}
+
+.icon-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    font-size: 20px;
+    transition: all 0.25s ease-in-out;
+}
+
+.card-text-label {
+    color: #2b3384;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 0;
+    transition: color 0.25s ease-in-out;
+}
+
+.floating-card-item:hover {
+    background-color: #2b3384 !important;
+}
+
+.floating-card-item:hover .card-text-label {
+    color: #ffffff !important;
+}
+
+.floating-card-item:hover .icon-circle i {
+    color: #ffffff !important;
+}
+
+.floating-card-item:hover .icon-circle img {
+    filter: brightness(0) invert(1) !important;
+    transition: filter 0.25s ease-in-out;
+}
+
+@media (max-width: 576px) {
+    .floating-cards-container {
+        margin-top: -65px !important;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .floating-card-item {
+        padding: 25px 10px;
+    }
+    .icon-circle {
+        width: 48px;
+        height: 48px;
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    .card-text-label {
+        font-size: 13px;
+    }
+}
+
+/* --- UPDATED: Why Choose Us Icon Styling --- */
+.why-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    /* border: 2px dashed #7dd0da; */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+.why-choose-us .text-dark-blue {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.contact-footer-section {
+    background-color: #f9fbfd;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* --- Lower Footer Bar --- */
+/* --- Lower Footer Bar (Curved Info Bar) --- */
+.info-bar {
+    position: relative;
+    width: 100%;
+    min-height: 160px;
+    background-color: #ffffff; /* Fills the top-left area above the curve */
+    overflow: hidden;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+}
+
+.info-bar-svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Positions the left text perfectly over the dip area */
+.info-left {
+    margin-top: -15px;
+    
+}
+
+/* Positions the right text safely deep inside the blue wave */
+.info-right {
+    padding-top: 40px;
+}
+
+/* Mobile responsive layout adjustment */
+@media (max-width: 768px) {
+    .info-bar {
+        min-height: 220px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .info-left {
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+    .info-right {
+        padding-top: 20px;
+    }
+}
+
+/* --- Hover-Triggered Animated Heading --- */
+.animated-heading {
+    background: linear-gradient(90deg, #2b3384, #3bb2c1, #7dd0da, #2b3384);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 6s ease-in-out infinite;
+    color: transparent; 
+    animation: gradientShift 6s ease-in-out infinite;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+}
+
+.animated-heading::after {
+    content: '';
+    position: absolute;
+    height: 4px;
+    bottom: 0;
+    left: 50%; 
+    width: 0%; 
+    background: linear-gradient(90deg, #3bb2c1, #2b3384);
+    border-radius: 2px;
+    transition: all 0.4s ease-in-out;
+    transform: translateX(-50%);
+}
+
+.animated-heading {
+    transform: scale(1.08); 
+    filter: drop-shadow(0px 8px 12px rgba(59, 178, 193, 0.3));
+    animation: gradientShift 3s ease-in-out infinite; 
+}
+
+.animated-heading::after {
+    width: 100%;
+    box-shadow: 0 0 12px rgba(59, 178, 193, 0.8), 0 0 20px rgba(43, 51, 132, 0.4); 
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* --- Dual Vertical Coverflow Gallery --- */
+.gallery-section {
+    touch-action: pan-y;
+}
+
+.vertical-coverflow {
+    touch-action: pan-y;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+/* Replace this section in your style.css */
+.vertical-coverflow {
+    position: relative;
+    height: 1050px; /* Increased from 730px to accommodate larger images */
+    width: 100%;
+    max-width: 480px; /* Increased from 380px to make images larger */
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+}
+
+.vertical-coverflow:active {
+    cursor: grabbing;
+}
+
+.vc-item {
+    position: absolute;
+    width: 100%;
+    height: auto; /* Keeps the original aspect ratio intact */
+    border-radius: 12px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    will-change: transform, opacity;
+    transition: transform 0.1s ease-out, opacity 0.1s ease-out;
+}
+
+.vc-item img {
+    width: 100%;
+    height: auto; 
+    display: block;
+}
+
+.gallery-scroll-track {
+    height: 350vh; 
+    position: relative;
+    width: 100%;
+}
+
+.gallery-section.sticky-container {
+    position: sticky;
+    top: 0;
+    height: 100vh; 
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    .vertical-coverflow {
+        height: 480px; /* Proportionally increased from 380px for mobile */
+    }
+}
+/* --- Exact Match Contact Section --- */
+.contact-footer-section {
+    background-color: #ffffff;
+    position: relative;
+    padding-top: 17rem !important;
+    padding-bottom: 17em !important;
+    overflow: hidden;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+/* Add your background eye graphic here */
+.contact-bg-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    /* Replace this URL with the actual path to your swoosh/eye background image */
+    background-image: url('images/logo1.jpg'); 
+    background-size:cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    opacity: 0.15; /* Adjust transparency if needed */
+    z-index: 0;
+    pointer-events: none;
+    margin: 20px;
+    
+}
+
+.contact-form-box {
+    border: 1px solid #c9c9c9 !important;
+    height: auto; /* Fixed height to match reference proportions */
+}
+
+.custom-input {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #333;
+    background-color: #fff;
+    box-shadow: none !important;
+}
+
+.custom-input::placeholder {
+    color: #c0c0c0;
+    font-weight: 300;
+}
+
+.custom-input:focus {
+    border-color: #3bb2c1;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #31abbb;
+    font-size: 14px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: none;
+}
+
+.submit-btn:hover {
+    background-color: #278d9b;
+}
+
+/* Exact purple-blue color mapping for this specific section */
+.contact-footer-section .text-primary {
+    color: #333b8a !important; 
+}
+
+/* --- Copyright Footer Bar --- */
+/* --- Copyright Footer Bar --- */
+.copyright-footer {
+    background-color: #131c26; 
+    width: 100%;
+}
+
+.copyright-footer .text-white {
+    letter-spacing: 0.5px;
+    font-size: 13px;
+}
+
+/* Link styling */
+.footer-link {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+}
+
+.footer-link:hover {
+    color: #3bb2c1; /* Matches your theme's light blue on hover */
+    text-decoration: none;
+}
+/* ==========================================================================
+   Floating Persistent Popups & Minimization System Styling (Fixed Overflows)
+   ========================================================================== */
+
+/* --- Wrapper Positions --- */
+.popup-wrapper {
+    position: fixed;
+    bottom: 35px;
+    z-index: 1060;
+}
+.left-popup-side { left: 35px; }
+.right-popup-side { right: 35px; }
+
+/* --- Base Popup Box Elements with Navy Blue Vector Wave Background --- */
+.floating-popup {
+    background: #ffffff;
+    border: 3px solid #3bb2c1;
+    border-radius: 16px;
+    padding: 35px 25px 25px 25px; /* Added extra top padding to give room to the inside button */
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+    position: relative;
+    overflow: hidden; /* Clips the background vector shapes cleanly */
+    animation: popupScaleIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* --- Crisp Pure CSS Vector Abstract Wave Designs --- */
+.floating-popup::before {
+    content: "";
+    position: absolute;
+    bottom: -100px;
+    right: -60px;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, #1c225c 0%, #2b3384 100%);
+    border-radius: 45% 55% 40% 60% / 45% 40% 60% 55%; 
+    opacity: 0.12; 
+    pointer-events: none;
+    z-index: 1;
+    transform: rotate(-15deg);
+}
+
+.floating-popup::after {
+    content: "";
+    position: absolute;
+    bottom: -140px;
+    right: -20px;
+    width: 240px;
+    height: 240px;
+    background: linear-gradient(135deg, #2b3384 0%, #3bb2c1 100%);
+    border-radius: 50% 40% 60% 40% / 40% 60% 40% 60%;
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 1;
+    transform: rotate(30deg);
+}
+
+/* Keep internal text layouts safely above background elements */
+.popup-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- FIX: Inside-Anchored Minimize Control Button --- */
+.close-popup {
+    position: absolute;
+    top: 12px;     /* Changed from negative values to fit cleanly within overflow boundaries */
+    right: 12px;   /* Changed from negative values to fit cleanly within overflow boundaries */
+    background: #2b3384;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
+    z-index: 10;   /* Stays layered above background visual design vectors */
+}
+.close-popup:hover {
+    background: #ff3333;
+    transform: scale(1.08);
+}
+
+/* --- Minimized Pill Styles --- */
+.minimized-trigger {
+    background: #2b3384;
+    color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 35px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    animation: popupScaleIn 0.3s ease-out forwards;
+}
+.minimized-trigger[style*="display: none"],
+    .minimized-trigger[style*="display:none"] {
+        display: none !important;
+    }
+.minimized-trigger:hover {
+    background: #3bb2c1;
+    transform: translateY(-4px);
+}
+
+.popup-icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+.popup-link:hover .popup-icon-box {
+    background: #e9ecef !important;
+}
+.popup-link:hover span {
+    color: #3bb2c1;
+}
+
+@keyframes popupScaleIn {
+    0% { opacity: 0; transform: scale(0.85) translateY(10px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* --- COMPUTER / DESKTOP MODE (EXTRA LARGE UI - 30% BIGGER) --- */
+@media (min-width: 769px) {
+    .floating-popup {
+        width: 468px;
+        border-radius: 20px;
+    }
+    .left-popup-side { left: 45px; }
+    .right-popup-side { right: 45px; }
+
+    .popup-content h6 {
+        font-size: 24px !important;
+        margin-bottom: 24px !important;
+        letter-spacing: 0.5px;
+        padding-right: 25px; /* Keeps heading layout clear of the button area */
+    }
+    
+    .popup-content span {
+        font-size: 20px !important;
+    }
+    
+    .popup-content div.mb-3, 
+    .popup-link.mb-3 {
+        margin-bottom: 24px !important;
+    }
+
+    .popup-content .text-dark-blue {
+        font-size: 16px !important;
+        letter-spacing: 1px;
+    }
+
+    .popup-content .style-closed-label {
+        font-size: 15px !important;
+    }
+
+    .popup-icon-box {
+        width: 58px !important;
+        height: 58px !important;
+        margin-right: 15px !important;
+    }
+
+    .popup-icon-box i {
+        font-size: 28px !important;
+    }
+
+    /* Precise Sizing for Desktop Button */
+    .close-popup {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+}
+
+/* --- MOBILE MODE (Identical Size, Absolute Minimal Bottom Gap) --- */
+@media (max-width: 768px) {
+    .popup-wrapper:has(.minimized-trigger:not([style*="display: none"])) {
+        width: auto !important;
+    }
+    
+    .left-popup-side { left: 15px !important; bottom: 15px !important; }
+    .right-popup-side { right: 15px !important; bottom: 15px !important; }
+
+    .left-popup-side:has(.minimized-trigger:not([style*="display: none"])) {
+        bottom: 15px !important; 
+    }
+
+    /* 1. Turn the button into a clean, floating circle */
+    .minimized-trigger {
+        width: 46px !important;       
+        height: 46px !important;      
+        padding: 0 !important;         
+        border-radius: 50% !important; 
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    /* 2. Make the icon larger and perfectly center it */
+    .minimized-trigger i {
+        font-size: 18px !important;
+        margin-right: 0 !important;   /* Forces icon to the center */
+    }
+
+    /* 3. Hide the text on mobile screens */
+    .minimized-trigger .trigger-text {
+        display: none !important;
+    }
+
+    /* 4. SWITCH TO AUTO HEIGHT to wrap text with absolute precision */
+    .floating-popup {
+        height: auto !important; 
+        min-height: 105px !important; 
+        padding: 10px 6px 8px 6px !important; 
+        border-width: 2px !important;
+        border-radius: 12px !important;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .floating-popup::before {
+        width: 80px !important; height: 80px !important;
+        bottom: -40px !important; right: -25px !important;
+    }
+    .floating-popup::after {
+        width: 65px !important; height: 65px !important;
+        bottom: -40px !important; right: -15px !important;
+    }
+
+    /* 5. Content alignment */
+    .popup-content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start !important; 
+        gap: 3px !important; 
+    }
+
+    .popup-content h6 {
+        margin-top: 0 !important; 
+        font-size: 9.5px !important;
+        margin-bottom: 2px !important; 
+        padding-bottom: 3px !important;
+        padding-right: 18px !important; 
+        line-height: 1.2 !important;
+    }
+    
+    .popup-content span {
+        font-size: 8px !important;
+        line-height: 1.2 !important;
+    }
+    
+    .popup-link {
+        margin-bottom: 0 !important; 
+        flex-direction: row !important; 
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100%;
+    }
+    
+    .popup-icon-box {
+        width: 14px !important;
+        height: 14px !important;
+        margin-right: 4px !important; 
+        margin-bottom: 0 !important;
+    }
+    
+    .popup-icon-box i {
+        font-size: 8.5px !important;
+    }
+    
+    .popup-content div.mb-3 {
+        margin-bottom: 0 !important; 
+    }
+
+    .popup-content .text-dark-blue {
+        font-size: 8px !important;
+        margin-bottom: 0px !important;
+    }
+    
+    .close-popup {
+        width: 18px !important;
+        height: 18px !important;
+        font-size: 9px !important;
+        top: 6px !important;
+        right: 6px !important;
+    }
+}
+
+/* Extra safety for ultra-narrow screens */
+@media (max-width: 380px) {
+    .floating-popup { min-height: 100px !important; }
+    .popup-content h6 { font-size: 8.5px !important; padding-right: 15px !important;}
+    .popup-content span { font-size: 7.5px !important; }
+    .popup-content .text-dark-blue { font-size: 7.5px !important; }
+    .popup-content { gap: 1px !important; }
+}
+/* ==========================================================================
+   Interactive Main Site Canvas Vector Background & Translucent Film Overlay
+   ========================================================================== */
+#siteInteractiveBg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -2; /* Pushed back one layer below the film layer */
+    pointer-events: none;
+    background-color: #ffffff;
+}
+
+/* --- The Translucent Softening Film Layer --- */
+.canvas-translucent-film {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; /* Sits directly on top of the canvas, but safely behind content */
+    pointer-events: none; /* Allows natural user interaction to pass straight through */
+    
+    /* Elegant frosted glass matte aesthetic using smooth gradients */
+    background: linear-gradient(
+        135deg, 
+        rgba(255, 255, 255, 0.72) 0%, 
+        rgba(245, 247, 250, 0.65) 50%, 
+        rgba(255, 255, 255, 0.78) 100%
+    );
+    
+    /* Adds a sleek premium backdrop blur texture */
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+/* --- Block Background and Film From Showing in the Top Header --- */
+.header-top {
+    background-color: #effafd !important; /* Solid opaque container context */
+    position: relative;
+    z-index: 1060; /* Forces top logo and layout above the glass overlay layers */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Remove competing solid colors so the underlying animation effect passes cleanly */
+body, 
+.bg-white, 
+.why-choose-us {
+    background-color: transparent !important;
+}
+
+/* Maintain crisp layer depth setups across landing modules */
+.services-section, 
+.why-choose-us,
+.floating-cards-container {
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================================================
+   Strict Side-by-Side Header Layout (PC Look on Mobile)
+   ========================================================================== */
+
+/* Base button setup to ensure it behaves correctly */
+.btn-contact-pill {
+    padding: 4px 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        padding-top: 8px !important;
+        padding-bottom: 8px !important;
+    }
+    
+    /* Control logo size */
+    .main-logo {
+        max-width: 100%; 
+        max-height: 55px; /* Prevents logo from getting too tall */
+        object-fit: contain;
+    }
+
+    /* Shrink the button aggressively */
+    .btn-contact-pill {
+        font-size: 9px !important;
+        padding: 2px 12px !important;
+        margin-bottom: 4px !important;
+    }
+
+    /* Shrink text so the long email fits perfectly */
+    .contact-text {
+        font-size: 9.5px !important; 
+        line-height: 1.2;
+    }
+
+    .contact-icon {
+        font-size: 9.5px !important;
+    }
+}
+
+/* For ultra-narrow phones (e.g., iPhone SE) */
+@media (max-width: 380px) {
+    .btn-contact-pill {
+        font-size: 8px !important;
+        padding: 2px 8px !important;
+    }
+    .contact-text {
+        font-size: 8px !important; 
+    }
+    .contact-icon {
+        font-size: 8px !important;
+    }
+}
+
+/* ==========================================================================
+   Non-Collapsing Navbar (PC Look on Mobile with Horizontal Swipe)
+   ========================================================================== */
+
+/* Force horizontal layout and enable touch scrolling */
+.mobile-scroll-nav {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; /* Smooth momentum scrolling on iOS */
+    scrollbar-width: none; /* Hides scrollbar in Firefox */
+}
+
+/* Hides scrollbar in Chrome/Safari/Edge */
+.mobile-scroll-nav::-webkit-scrollbar {
+    display: none; 
+}
+
+.mobile-scroll-nav .nav-item {
+    flex: 0 0 auto; /* Prevents text from squishing together */
+}
+
+@media (max-width: 768px) {
+    .custom-navbar {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    
+    .custom-navbar .nav-link {
+        font-size: 11px !important; /* Slightly smaller to fit more on screen */
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+}
+/* ==========================================================================
+   Force Landscape Hero Banner on Mobile
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* 1. Force the container to be short and landscape-shaped */
+    .hero-section {
+        height: 35vh !important;      /* Use a small percentage of screen height */
+        min-height: 220px !important; /* Never let it get too small */
+        max-height: 260px !important; /* Never let it become a tall portrait */
+    }
+
+    /* 2. Perfectly center the text wrapper in the new shorter box */
+    .hero-content-wrapper {
+        transform: translate(-50%, -55%) !important; /* Pulls text slightly up to avoid overlapping with floating cards below */
+        width: 100% !important;
+    }
+
+    /* 3. Remove the huge top margin that pushes text down on PC */
+    .hero-subtitle {
+        margin-top: 0 !important; 
+        font-size: 10px !important;
+        letter-spacing: 1px !important;
+        margin-bottom: 4px !important;
+    }
+
+    /* 4. Scale down the main heading to fit the landscape box */
+    .hero-title {
+        font-size: 22px !important;
+        line-height: 1.2 !important;
+    }
+}
+
+/* For ultra-small mobile screens */
+@media (max-width: 380px) {
+    .hero-section {
+        min-height: 200px !important;
+    }
+    .hero-title {
+        font-size: 19px !important;
+    }
+}
+/* ==========================================================================
+   Compact Floating Cards for Mobile
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* 1. Reduce how much it overlaps the banner above */
+    .floating-cards-container {
+        margin-top: -35px !important; 
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    /* 2. Shrink the white box padding (makes the box shorter) */
+    .floating-card-item {
+        padding: 15px 5px !important;
+    }
+
+    /* 3. Shrink the circular icon container */
+    .icon-circle {
+        width: 40px !important;
+        height: 40px !important;
+        margin-bottom: 6px !important;
+    }
+
+    /* 4. Shrink the actual image inside the circle */
+    .icon-circle .icon {
+        height: 40px !important;
+        width: auto !important;
+    }
+
+    /* 5. Shrink the text slightly */
+    .card-text-label {
+        font-size: 11px !important;
+        letter-spacing: 0.5px;
+    }
+}
+
+/* Extra small screens (older phones) */
+@media (max-width: 380px) {
+    .floating-cards-container {
+        margin-top: -25px !important; 
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+    .icon-circle {
+        width: 35px !important;
+        height: 35px !important;
+    }
+    .icon-circle .icon {
+        height: 35px !important;
+    }
+    .card-text-label {
+        font-size: 10px !important;
+    }
+}
+/* --- MOBILE & TABLET VIEWPORT OVERRIDE (STRICT LEFT/RIGHT ALIGNMENT) --- */
+@media (max-width: 991px) {
+    .info-bar {
+        min-height: 110px !important; 
+    }
+
+    /* Force absolute strict row layout */
+    .infobar-master-row {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding-top: 15px !important;
+    }
+
+    /* =========================================
+       LEFT SIDE: STRICTLY LEFT ALIGNED
+       ========================================= */
+    .infobar-split-left {
+        width: 50% !important;
+        padding-left: 15px !important; /* Anchors it cleanly to the left edge */
+        padding-right: 5px !important;
+        display: block !important;
+    }
+    
+    /* This wildcard forces EVERY element inside the left column to align left */
+    .infobar-split-left, 
+    .infobar-split-left * {
+        text-align: left !important;
+    }
+
+    /* =========================================
+       RIGHT SIDE: STRICTLY RIGHT ALIGNED
+       ========================================= */
+    .infobar-split-right {
+        width: 50% !important;
+        padding-right: 15px !important; /* Anchors it cleanly to the right edge */
+        padding-left: 5px !important;
+        display: block !important;
+    }
+    
+    /* This overrides Bootstrap's d-inline-block to allow right alignment */
+    .infobar-hours-wrapper {
+        display: block !important; 
+        width: 100% !important;
+    }
+
+    /* This wildcard forces EVERY element inside the right column to align right */
+    .infobar-split-right, 
+    .infobar-split-right * {
+        text-align: right !important;
+    }
+
+    /* =========================================
+       TYPOGRAPHY SIZING
+       ========================================= */
+    .infobar-title-text {
+        font-size: 9px !important; 
+        line-height: 1.2 !important;
+        margin-bottom: 2px !important;
+        display: block !important;
+    }
+
+    .infobar-body-text {
+        font-size: 7.5px !important; 
+        line-height: 1.3 !important;
+        white-space: nowrap !important;
+        display: block !important;
+    }
+
+    /* Left Side Text Color & Shadow for readability over the wave */
+    .infobar-split-left .infobar-title-text,
+    .infobar-split-left .infobar-body-text {
+        color: #111111 !important;
+        text-shadow: 0 0 4px #ffffff, 0 0 3px #ffffff, 0 0 2px #ffffff !important; 
+    }
+}
+
+/* --- Extra Safety for Small Screens (under 380px wide) --- */
+@media (max-width: 380px) {
+    .info-bar {
+        min-height: 95px !important;
+    }
+    .infobar-title-text {
+        font-size: 8px !important;
+    }
+    .infobar-body-text {
+        font-size: 7px !important;
+    }
+    .infobar-master-row {
+        padding-top: 10px !important;
+    }
+}
+
+/* --- Left Popup Specific Overrides (2/3 Size & Translucent) --- */
+#leftPopup {
+    background: rgba(255, 255, 255, 0.65) !important; /* Translucent background */
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Ensure the background waves inside also respect the new opacity */
+#leftPopup::before, #leftPopup::after {
+    opacity: 0.05; 
+}
+
+@media (min-width: 769px) {
+    #leftPopup {
+        width: 252px !important; /* 2/3 of the original 468px */
+        padding: 24px 18px 18px 18px !important;
+    }
+    
+    #leftPopup .popup-content h6 {
+        font-size: 16px !important; /* Scaled down proportionally */
+        margin-bottom: 16px !important;
+    }
+    
+    #leftPopup .popup-content span {
+        font-size: 12px !important;
+    }
+    
+    #leftPopup .popup-icon-box {
+        width: 42px !important; /* Scaled down icon box */
+        height: 42px !important;
+    }
+    
+    #leftPopup .popup-icon-box i {
+        font-size: 20px !important;
+    }
+    
+    #leftPopup .popup-link.mb-3 {
+        margin-bottom: 16px !important; /* tighter spacing for the smaller box */
+    }
+}
+
+#rightPopup {
+    background: rgba(255, 255, 255, 0.65) !important; /* Translucent background */
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 1000px 0 50px 0 !important; /* Unique shape for the right popup */
+}
+
+/* Ensure the background waves inside also respect the new opacity */
+#rightPopup::before, #rightPopup::after {
+    opacity: 0.08; 
+}
+
+@media (min-width: 769px) {
+    #rightPopup {
+        width: 252px !important; 
+        height: 252px !important;/* 2/3 of the original 468px */
+        padding: 24px 18px 18px 18px !important;
+    }
+    
+    #rightPopup .popup-content h6 {
+        font-size: 14px !important; /* Scaled down proportionally */
+        margin-bottom: 16px !important;
+        margin-left: 70px;
+        margin-top: 25px;
+        
+    }
+    
+    #rightPopup .popup-content span {
+        font-size: 12px !important;
+        margin-left: 50px;
+    }
+    
+    #rightPopup .popup-icon-box {
+        width: 42px !important; /* Scaled down icon box */
+        height: 42px !important;
+    }
+    
+    #rightPopup .popup-icon-box i {
+        font-size: 20px !important;
+    }
+    
+    #rightPopup .popup-link.mb-3 {
+        margin-bottom: 16px !important; /* tighter spacing for the smaller box */
+    }
+}
+
+/* ==========================================================================
+   Left Popup Position Adjustments (Decreased Margins)
+   ========================================================================== */
+
+/* Base & Desktop Override */
+.popup-wrapper.left-popup-side {
+    bottom: 20px !important; /* Decreased from 35px */
+    left: 20px !important;   /* Decreased from 35px/45px */
+}
+
+@media (min-width: 769px) {
+    .popup-wrapper.left-popup-side {
+        bottom: 20px !important; 
+        left: 20px !important;   
+    }
+}
+
+/* Mobile Override (If you want it even tighter on phones) */
+@media (max-width: 768px) {
+    .popup-wrapper.left-popup-side {
+        bottom: 10px !important; /* Decreased from 15px */
+        left: 10px !important;   /* Decreased from 15px */
+    }
+    
+    /* Ensure the minimized trigger also respects the new bottom gap */
+    .left-popup-side:has(.minimized-trigger:not([style*="display: none"])) {
+        bottom: 10px !important; 
+    }
+}
+/* ==========================================================================
+   right Popup Position Adjustments (Decreased Margins)
+   ========================================================================== */
+
+/* Base & Desktop Override */
+.popup-wrapper.right-popup-side {
+    bottom: 20px !important; /* Decreased from 35px */
+    right: 20px !important;   /* Decreased from 35px/45px */
+}
+
+@media (min-width: 769px) {
+    .popup-wrapper.right-popup-side {
+        bottom: 20px !important; 
+        right: 20px !important;   
+    }
+}
+
+/* Mobile Override (If you want it even tighter on phones) */
+@media (max-width: 768px) {
+    .popup-wrapper.right-popup-side {
+        bottom: 10px !important; /* Decreased from 15px */
+        right: 10px !important;   /* Decreased from 15px */
+    }
+    
+    /* Ensure the minimized trigger also respects the new bottom gap */
+    .right-popup-side:has(.minimized-trigger:not([style*="display: none"])) {
+        bottom: 10px !important; 
+    }
+}
+
+@media (max-width: 380px) {
+    /* Define fixed dimensions to hold the curved shape properly */
+    #rightPopup {
+        width: 145px !important;
+        height: 145px !important;
+        padding: 12px 10px 10px 10px !important;
+    }
+    
+    /* Push heading down and right, decrease font size */
+    #rightPopup .popup-content h6 {
+        font-size: 8.5px !important;
+        margin-left: 35px !important;
+        margin-top: 22px !important;
+        margin-bottom: 6px !important;
+        padding-right: 0 !important;
+    }
+    
+    /* Push span text right, decrease font size */
+    #rightPopup .popup-content span {
+        font-size: 7.5px !important;
+        margin-left: 25px !important;
+        line-height: 1.2 !important;
+    }
+
+    #rightPopup .popup-content .text-dark-blue {
+        font-size: 7px !important;
+        margin-bottom: 1px !important;
+    }
+
+    #rightPopup .popup-content .style-closed-label {
+        font-size: 6.5px !important;
+        margin-top: 2px !important;
+    }
+    
+    #rightPopup .popup-content div.mb-3 {
+        margin-bottom: 6px !important;
+    }
+}

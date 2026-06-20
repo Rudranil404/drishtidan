@@ -1,0 +1,496 @@
+/* ==========================================================================
+   Services Interactive Pathway Styling (Vertical Layout, Blur, Hover Buttons)
+   ========================================================================== */
+
+body {
+    background-color: #f8f9fa; 
+}
+
+/* ==========================================================================
+   1. Background Full Length & Blur Environment
+   ========================================================================== */
+.services-interactive-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: auto; 
+    overflow: hidden;
+    padding-top: 40px;
+    padding-bottom: 120px;
+    font-family: 'Poppins', sans-serif;
+    
+    background-image: url('../../images/services/bg.jpeg');
+    
+    /* --- UPDATED PROPERTIES --- */
+    background-position: top center;  /* Aligns the top of the image just below the navbar */
+    background-repeat: no-repeat;
+    background-attachment: scroll;    /* Allows the background to move naturally as you scroll down */
+    background-size: cover;           /* Scales the image to fill the container without distorting the ratio */
+    
+    transition: filter 0.4s ease;
+}
+
+.services-interactive-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.6); 
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+.blur-overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    background: rgba(0, 0, 0, 0);
+    z-index: 2;
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.services-interactive-section.is-focused .blur-overlay {
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.3); 
+}
+
+.services-header {
+    position: relative;
+    z-index: 5;
+}
+
+/* ==========================================================================
+   2. Vertical Pathway & Node Circle Sizing
+   ========================================================================== */
+.pathway-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px; 
+    height: 1400px; 
+    margin: 0 auto;
+    z-index: 5;
+    transition: all 0.4s ease;
+}
+
+.pathway-container.focus-mode .service-node:not(.active-node) {
+    filter: blur(8px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.pathway-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.service-node {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.node-circle {
+    width: 160px; 
+    height: 160px; 
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid #ffffff; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.node-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+/* FIX: Node Label positioned exactly opposite to the popup modal */
+.node-label {
+    position: absolute;
+    top: 50%;
+    right: 110%; /* Default right side modal, label sits on left */
+    transform: translateY(-50%);
+    margin-top: 0;
+    font-weight: 700;
+    font-size: 14px;
+    color: #1c225c;
+    text-align: center;
+    text-transform: uppercase;
+    width: 160px;
+    line-height: 1.3;
+    background: rgba(255,255,255,0.95); 
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 2px solid #e8f8fa;
+    transition: all 0.3s ease;
+}
+
+/* If modal opens left, label moves to the right */
+.service-node.open-left .node-label {
+    right: auto;
+    left: 110%;
+}
+
+/* Vertical Node Positions */
+#node-optometry { top: 0%; left: 48%; }
+#node-diabetic  { top: 28%; left: 45%; }
+#node-glaucoma  { top: 52%; left: 25%; }
+#node-macular   { top: 90%; left: 45%; }
+
+@media (min-width: 992px) {
+    .service-node:hover {
+        z-index: 100; 
+        transform: translateY(-8px) scale(1.02) !important;
+        transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    
+    .service-node:hover .node-circle {
+        border-color: #3bb2c1;
+        box-shadow: 0 0 0 6px rgba(59, 178, 193, 0.2), 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+    .service-node:hover .node-circle img {
+        transform: scale(1.1);
+    }
+
+    .service-node:hover .service-popup {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(-50%) translateX(0);
+    }
+}
+
+/* ==========================================================================
+   3. New Popup Layout & Expanding Floating Buttons
+   ========================================================================== */
+.service-popup {
+    position: absolute;
+    top: 50%;
+    left: 130%; 
+    transform: translateY(-50%) translateX(15px);
+    width: 420px; 
+    opacity: 0;
+    pointer-events: none; 
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1000;
+}
+
+.hover-bridge {
+    position: absolute;
+    top: -40px;
+    bottom: -40px;
+    left: -50px; 
+    width: 60px;
+    background: transparent;
+    z-index: -1;
+}
+
+.popup-content-box {
+    background: #f7ffd9; 
+    border: 3px solid #ffffff; 
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    width: 100%;
+    position: relative;
+}
+
+.service-node.open-left .service-popup {
+    left: auto;
+    right: 130%;
+    transform: translateY(-50%) translateX(-15px);
+}
+
+.service-node.open-left .service-popup .hover-bridge {
+    left: auto;
+    right: -50px;
+}
+/* Triangles */
+.popup-content-box::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -15px; 
+    margin-top: -12px;
+    border-width: 12px 14px 12px 0;
+    border-style: solid;
+    border-color: transparent #ffffff transparent transparent;
+}
+.popup-content-box::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -11px; 
+    margin-top: -9px;
+    border-width: 9px 11px 9px 0;
+    border-style: solid;
+    border-color: transparent #e8f8fa transparent transparent; 
+    z-index: 1;
+}
+
+.service-node.open-left .popup-content-box::after {
+    left: auto; right: -15px;
+    border-width: 12px 0 12px 14px;
+    border-color: transparent transparent transparent #ffffff;
+}
+.service-node.open-left .popup-content-box::before {
+    left: auto; right: -11px;
+    border-width: 9px 0 9px 11px;
+    border-color: transparent transparent transparent #e8f8fa;
+}
+
+.popup-title {
+    color: #1c225c;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.popup-desc {
+    color: #1c225c;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* FIX: Floating buttons completely removed from text layout to prevent squishing */
+.popup-actions-floating {
+    position: absolute;
+    top: 25px; 
+    left: 100%; 
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.popup-actions-floating::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    bottom: -20px;
+    left: -30px; /* Bridges the 15px margin-left gap */
+    width: 30px;
+    background: transparent;
+    z-index: -1;
+}
+
+/* Sits outside left edge for open-left nodes */
+.service-node.open-left .popup-actions-floating {
+    left: auto;
+    right: 100%;
+    margin-left: 0;
+    margin-right: 15px;
+    align-items: flex-end;
+}
+.service-node.open-left .popup-actions-floating::before {
+    left: auto;
+    right: -30px;
+}
+
+.floating-btn {
+    display: flex;
+    align-items: center;
+    background: #333b8a; 
+    color: #ffffff;
+    height: 52px;
+    width: 52px; 
+    border-radius: 30px;
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    overflow: hidden;
+    transition: width 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), background 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    white-space: nowrap;
+}
+
+.floating-btn .icon-wrapper {
+    min-width: 48px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.floating-btn i {
+    font-size: 22px;
+}
+
+.floating-btn .btn-text {
+    opacity: 0;
+    font-weight: 600;
+    font-size: 14px;
+    padding-right: 18px;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+}
+
+/* Reverse the text direction for left-opening nodes */
+.service-node.open-left .floating-btn {
+    flex-direction: row-reverse;
+}
+.service-node.open-left .floating-btn .btn-text {
+    padding-right: 0;
+    padding-left: 18px;
+    transform: translateX(10px); 
+}
+
+/* Hover Mechanics */
+.floating-btn:hover {
+    width: 200px; 
+    background: #3bb2c1; 
+    color: #ffffff;
+}
+
+.floating-btn:hover .btn-text {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0.1s; 
+}
+
+/* ==========================================================================
+   4. Entrance Animations
+   ========================================================================== */
+@keyframes fadeDown {
+    0% { opacity: 0; transform: translateY(-40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.services-header {
+    opacity: 0;
+    animation: fadeDown 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s forwards;
+}
+
+@keyframes drawPathVertical {
+    0% { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(-30px); }
+    100% { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+
+@keyframes waterFlow {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -120; }
+}
+
+.animated-path {
+    opacity: 0;
+    animation: drawPathVertical 2s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s forwards,
+               waterFlow 4s linear infinite 2.5s;
+}
+
+@keyframes nodePopIn {
+    0% { opacity: 0; transform: translateY(50px) scale(0.7); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.service-node {
+    opacity: 0; 
+    animation: nodePopIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+#node-optometry   { animation-delay: 0.5s; }
+#node-diabetic    { animation-delay: 0.65s; }
+#node-glaucoma    { animation-delay: 0.8s; }
+#node-macular     { animation-delay: 0.95s; }
+/* ==========================================================================
+   Global Focus Overrides (Fixes SVG Line & Fixed Footer Popups)
+   ========================================================================== */
+
+/* 1. Blur the dashed SVG line when a node is hovered */
+.pathway-container.focus-mode .pathway-svg {
+    filter: blur(5px);
+    opacity: 0.5;
+}
+
+/* Ensure the SVG transitions smoothly back to normal */
+.pathway-svg {
+    transition: filter 0.4s ease, opacity 0.4s ease;
+}
+
+/* 2. Target the fixed Appointment/Visiting popups when focus is active */
+body.service-focus-active .popup-wrapper {
+    filter: blur(6px) !important;
+    opacity: 0.5 !important;
+    pointer-events: none !important; /* Prevents clicking them while blurred */
+    
+    /* FIX: Drops them from z-index 1060 down to 1. 
+       Because the pathway container is z-index 5, this forces the 
+       bottom buttons to render BEHIND the hover popups! */
+    z-index: 1 !important; 
+}
+
+/* Ensure the fixed bottom wrappers transition smoothly */
+.popup-wrapper {
+    transition: filter 0.4s ease, opacity 0.4s ease, z-index 0.4s ease !important;
+}
+@media (max-width: 991px) {
+    /* 1. Reset the Pathway Container */
+    .pathway-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        height: auto !important;
+        padding-top: 20px !important;
+    }
+
+    /* 2. Hide the complex SVG line */
+    .pathway-svg { display: none !important; }
+
+    /* 3. Reset Nodes to standard document flow */
+    .equipment-node, .service-node {
+        position: relative !important;
+        width: 100% !important;
+        transform: none !important;
+        margin-bottom: 40px !important;
+    }
+
+    /* 4. Fix Circular Imagery */
+    .node-circle {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        margin: 0 auto 15px auto !important;
+    }
+
+    /* 5. Force Visibility for Content & Buttons */
+    .hover-btns, .service-popup, .popup-actions-floating {
+        position: relative !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        transform: none !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+    
+    /* Ensure text doesn't overlap */
+    .equipment-title, .node-label {
+        position: relative !important;
+        width: 90% !important;
+        margin: 0 auto 10px auto !important;
+        left: auto !important;
+        top: auto !important;
+    }
+}

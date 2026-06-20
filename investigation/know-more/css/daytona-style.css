@@ -1,0 +1,182 @@
+/* ==========================================================================
+   Daytona Investigative Equipment Page Specific Styles
+   ========================================================================== */
+
+/* Typography & Color Variables */
+.daytona-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --dt-primary: #ff6a6a;   /* Deep Navy */
+    --dt-teal: #0e008f;      /* Vibrant Teal */
+    --dt-body: #4b684a;      /* Slate Gray */
+    --dt-tint: #F0F7F8;      /* Soft Cyan Tint */
+    --dt-text: #9500a3;      /* Dark Indigo for Bengali section */
+}
+
+p.color-body {
+    color: var(--dt-text) !important;
+}
+.color-body li {
+    color: var(--dt-text) !important;
+}
+
+.color-body ul li {
+    color: var(--dt-text) !important;
+}
+
+/* Base Classes */
+.color-primary { color: var(--dt-primary) !important; }
+.color-teal { color: var(--dt-teal) !important; }
+.color-body { color: var(--dt-body) !important; }
+
+/* Wrapper & Background */
+.daytona-content-wrapper {
+    background-color: var(--dt-tint);
+    min-height: calc(100vh - 200px); /* accounts for header/footer */
+}
+
+.custom-container {
+    max-width: 1200px;
+}
+
+/* Hero Section */
+.daytona-badge {
+    display: inline-block;
+    background: rgba(0, 123, 143, 0.1);
+    color: var(--dt-teal);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.relative-image-container {
+    position: relative;
+    padding: 20px;
+}
+
+.image-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 40px;
+    bottom: 40px;
+    background: linear-gradient(135deg, var(--dt-teal), #4ea8de);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.15;
+}
+
+.daytona-main-img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.daytona-main-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(0, 123, 143, 0.2) !important;
+}
+
+/* Info Cards (Applications & Advantages) */
+.info-card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.border-top-teal {
+    border-top: 5px solid var(--dt-teal) !important;
+}
+
+.border-top-primary {
+    border-top: 5px solid var(--dt-primary) !important;
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.custom-list li::before {
+    content: '\f058'; /* FontAwesome check-circle */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 14px;
+}
+
+/* Procedure Section */
+.procedure-box {
+    border: 1px solid rgba(0,0,0,0.05);
+    border-left: 5px solid var(--dt-primary);
+}
+
+.procedure-list {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.procedure-list li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+}
+
+.procedure-list li::marker {
+    color: var(--dt-teal);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Bengali Section */
+.bengali-card {
+    background: linear-gradient(135deg, var(--dt-primary), #2a337e);
+    position: relative;
+}
+
+.relative-overflow {
+    overflow: hidden;
+}
+
+.bengali-card::before {
+    content: '';
+    position: absolute;
+    right: -100px;
+    top: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--dt-teal) 0%, transparent 70%);
+    opacity: 0.4;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.text-info {
+    color: #5CD1E5 !important; /* Lighter teal for dark background readability */
+}
+
+.bengali-list {
+    padding-left: 20px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.9);
+}
+
+.bengali-list li {
+    margin-bottom: 10px;
+}

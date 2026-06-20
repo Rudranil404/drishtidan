@@ -1,0 +1,483 @@
+body {
+    background-color: #f8f9fa; 
+}
+/* ==========================================================================
+   Investigative Equipment Interactive Pathway Styling
+   ========================================================================== */
+
+/* 1. Background & Environment */
+.equipment-interactive-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    height: auto; 
+    overflow: hidden;
+    padding-top: 40px;
+    padding-bottom: 120px;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    
+    background-image: url('../../images/services/bg.jpeg');
+    
+    /* --- UPDATED PROPERTIES --- */
+    background-position: top center;  /* Aligns the top of the image just below the navbar */
+    background-repeat: no-repeat;
+    background-attachment: scroll;    /* Allows the background to move naturally as you scroll down */
+    background-size: cover;           /* Scales the image to fill the container without distorting the ratio */
+    
+    transition: filter 0.4s ease;
+}
+
+.equipment-interactive-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.61); 
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+.blur-overlay {
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+    background: rgba(0, 0, 0, 0);
+    z-index: 2;
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.equipment-interactive-section.is-focused .blur-overlay {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.4); 
+}
+
+.equipment-main-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+/* ==========================================================================
+   2. Canvas & Pathway Layout
+   ========================================================================== */
+.pathway-container {
+    position: relative;
+    width: 100%;
+    max-width: 1400px; 
+    /* Massive vertical height creates the huge gaps between nodes */
+    aspect-ratio: 1400 / 2200;
+    height: auto;
+    margin: 40px auto 0 auto;
+    z-index: 5;
+}
+
+.equipment-interactive-section.is-focused .equipment-node:not(.active-node) {
+    filter: blur(6px);
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.pathway-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    transition: filter 0.4s ease, opacity 0.4s ease;
+}
+
+.equipment-interactive-section.is-focused .pathway-svg {
+    filter: blur(4px);
+    opacity: 0.4;
+}
+
+@keyframes drawPath {
+    from { 
+        stroke-dashoffset: 400; /* Adjust based on total path length */
+    }
+    to { 
+        stroke-dashoffset: 0; 
+    }
+}
+.animated-path {
+    stroke-dasharray: 10, 10; 
+    animation: drawPath 4s linear infinite; 
+}
+
+/* ==========================================================================
+   3. Nodes & Circular Imagery
+   ========================================================================== */
+.equipment-node {
+    position: absolute;
+    width: 0;
+    height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.node-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 130px; 
+    height: 130px; 
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid #ffffff; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 0 20px rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    z-index: 5;
+}
+
+.node-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Perfect Mathematical Plotting along the deep sweeping curve */
+#node-eq1 { left: 10.71%; top: 6.81%; }
+#node-eq2 { left: 28.06%; top: 17.61%; }
+#node-eq3 { left: 42.62%; top: 28.40%; }
+#node-eq4 { left: 54.40%; top: 39.20%; }
+#node-eq5 { left: 63.39%; top: 50.00%; } 
+#node-eq6 { left: 69.58%; top: 60.79%; }
+#node-eq7 { left: 72.98%; top: 71.59%; }
+#node-eq8 { left: 73.60%; top: 82.38%; }
+#node-eq9 { left: 71.42%; top: 93.18%; }
+
+/* Hover States */
+.equipment-node:hover { z-index: 100; }
+.equipment-node:hover .node-circle {
+    transform: translate(-50%, -50%) scale(1.1);
+    border-color: #3bb2c1;
+    box-shadow: 0 15px 40px rgba(59, 178, 193, 0.3);
+}
+.equipment-node:hover .node-circle img { transform: scale(1.15); }
+
+/* ==========================================================================
+   4. Floating Interaction Buttons & Titles (Opposite Layouts)
+   ========================================================================== */
+   
+.equipment-title {
+    position: absolute;
+    top: 50%;
+    right: 10%; 
+    transform: translateY(-50%);
+    margin-top: 0;
+    font-weight: 700;
+    font-size: 12px;
+    color: #1c225c;
+    text-align: center;
+    text-transform: uppercase;
+    width: 210px;
+    line-height: 1.3;
+    background: rgba(255,255,255,0.95); 
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 2px solid #e8f8fa;
+    transition: all 0.3s ease;
+}
+
+.title-above {
+    position: absolute;
+    TOP: -160px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.title-below {
+    position: absolute;
+    top: 110px; 
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@media (min-width: 992px) {
+    .title-right {
+        position: absolute;
+        top: 50%;
+        left: 100px; 
+        transform: translateY(-50%);
+        text-align: center; 
+        margin: 0;
+    }
+}
+
+.hover-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 15;
+}
+
+/* FIX: Invisible hit-box bridge to prevent the hover from dropping */
+.hover-btns::after {
+    content: '';
+    position: absolute;
+    left: -30px;
+    right: -30px;
+    height: 70px;
+    z-index: -1;
+}
+
+.btns-above {
+    position: absolute;
+    bottom: 95px; 
+    left: 50%;
+    transform: translate(-50%, 10px); 
+}
+
+/* Bridges downwards towards the circle */
+.btns-above::after {
+    bottom: -35px;
+}
+
+.btns-below {
+    position: absolute;
+    top: 95px; 
+    left: 50%;
+    transform: translate(-50%, -10px); 
+}
+
+/* Bridges upwards towards the circle */
+.btns-below::after {
+    top: -35px;
+}
+
+/* Hover reveal */
+.equipment-node:hover .btns-above {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
+}
+
+.equipment-node:hover .btns-below {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
+}
+
+.eq-pill-btn {
+    display: inline-flex; 
+    align-items: center;
+    background: #2b3384; 
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid transparent;
+}
+
+.eq-pill-btn i { font-size: 13px; margin-right: 8px; }
+.eq-pill-btn:hover { background: #ffffff; color: #2b3384; border-color: #2b3384; }
+
+/* ==========================================================================
+   5. Entrance Animations & Responsive Design
+   ========================================================================== */
+.equipment-node {
+    position: absolute;
+    width: 0;
+    height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.node-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 160px; 
+    height: 160px; 
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid #ffffff; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), 0 0 20px rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    z-index: 5;
+}
+
+.node-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Inverse curve coordinates */
+#node-eq1 { left: 14.28%; top: 7.14%; }
+#node-eq2 { left: 6.03%; top: 17.86%; }
+#node-eq3 { left: 2.68%; top: 28.57%; }
+#node-eq4 { left: 4.24%; top: 39.28%; }
+#node-eq5 { left: 10.71%; top: 50.00%; } 
+#node-eq6 { left: 22.10%; top: 60.71%; }
+#node-eq7 { left: 40.39%; top: 72.43%; }
+#node-eq8 { left: 59.60%; top: 82.14%; }
+#node-eq9 { left: 85.71%; top: 92.86%; }
+
+.equipment-node:hover { z-index: 100; }
+.equipment-node:hover .node-circle {
+    border-color: #3bb2c1;
+    box-shadow: 0 15px 40px rgba(59, 178, 193, 0.3);
+}
+.equipment-node:hover .node-circle img { transform: scale(1.15); }
+
+/* Mobile Stacked Layout */
+@media (max-width: 991px) {
+    .pathway-container { 
+        aspect-ratio: auto; 
+        height: auto; 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+        padding-bottom: 60px; 
+    }
+    
+    .pathway-svg { display: none; }
+    
+    .equipment-node {
+        position: relative;
+        left: auto !important;
+        top: auto !important;
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        transform: none !important;
+    }
+    
+    .node-circle {
+        position: relative;
+        transform: none;
+        top: auto; left: auto;
+        width: 140px; 
+        height: 140px;
+        order: 2; 
+        margin: 15px 0;
+    }
+    
+    .equipment-title {
+        position: relative;
+        top: auto !important; bottom: auto !important;
+        left: auto !important; transform: none !important;
+        font-size: 14px;
+        order: 1; 
+    }
+    
+    .hover-btns {
+        position: relative;
+        top: auto !important; bottom: auto !important;
+        left: auto !important; transform: none !important;
+        opacity: 1 !important; 
+        pointer-events: auto !important;
+        flex-direction: row; 
+        justify-content: center;
+        flex-wrap: wrap;
+        order: 3; 
+    }
+
+    /* Disable the invisible bridge on mobile since the layout is static */
+    .hover-btns::after {
+        display: none !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .pathway-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        height: auto !important;
+        padding-top: 20px !important;
+    }
+
+    .pathway-svg { display: none !important; }
+
+    .equipment-node, .service-node {
+        position: relative !important;
+        width: 100% !important;
+        transform: none !important;
+        margin-bottom: 40px !important;
+    }
+
+    .node-circle {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        margin: 0 auto 15px auto !important;
+    }
+
+    .hover-btns, .service-popup, .popup-actions-floating {
+        position: relative !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        transform: none !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+    
+    .equipment-title, .node-label {
+        position: relative !important;
+        width: 90% !important;
+        margin: 0 auto 10px auto !important;
+        left: auto !important;
+        top: auto !important;
+    }
+
+    .service-node, .equipment-node {
+        position: relative !important;
+        z-index: 10 !important; 
+        pointer-events: auto !important;
+        margin-bottom: 20px !important;
+    }
+
+    .floating-btn, .eq-pill-btn {
+        position: relative !important;
+        z-index: 20 !important; 
+        pointer-events: auto !important;
+        display: inline-flex !important;
+        padding: 12px 20px !important; 
+        margin: 5px !important;
+    }
+
+    .services-interactive-section.is-focused .blur-overlay,
+    .equipment-interactive-section.is-focused .blur-overlay {
+        display: none !important;
+    }
+}

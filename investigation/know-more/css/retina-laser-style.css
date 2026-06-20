@@ -1,0 +1,160 @@
+/* ==========================================================================
+   Retina Laser Specific Styles (Deep Forest & Emerald Green Theme)
+   Strict Rule: No Black Color Allowed
+   ========================================================================== */
+
+/* Typography & Base Variables */
+.equipment-info-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --dt-primary: #003f2f;   /* Deep Forest Green */
+    --dt-teal: #10b981;      /* Vibrant Emerald Laser Green */
+    --dt-body: #235c4d;      /* Muted Forest Green Text */
+    --dt-tint: #f0fdf4;      /* Very Soft Mint/Emerald Tint Background */
+    --dt-shadow: rgba(17, 45, 38, 0.08); /* Forest Green based shadow */
+    --dt-shadow-hover: rgba(16, 185, 129, 0.2); /* Emerald based hover shadow */
+}
+
+/* Base Classes */
+.color-primary { color: var(--dt-primary) !important; }
+.color-teal { color: var(--dt-teal) !important; }
+.color-body { color: var(--dt-body) !important; }
+.bg-tint { background-color: #ffffff !important; }
+
+/* Proper targeting to color paragraphs inside elements with .color-body */
+.color-body p, 
+.color-body li {
+    color: var(--dt-body) !important; 
+}
+
+/* Shadows strictly avoiding black */
+.shadow-custom {
+    box-shadow: 0 4px 15px var(--dt-shadow) !important;
+}
+
+.border-bottom-custom {
+    border-bottom: 1px solid rgba(17, 45, 38, 0.1) !important;
+}
+
+/* Wrapper & Background */
+.content-wrapper {
+    background-color: var(--dt-tint);
+    min-height: calc(100vh - 200px); 
+}
+
+.custom-container {
+    max-width: 1200px;
+}
+
+/* Hero Section */
+.equipment-badge {
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.15); 
+    color: var(--dt-teal);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.relative-image-container {
+    position: relative;
+    padding: 20px;
+}
+
+.image-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 40px;
+    bottom: 40px;
+    background: linear-gradient(135deg, var(--dt-teal), #34d399);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.2;
+}
+
+.main-img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px var(--dt-shadow-hover) !important;
+}
+
+/* Info Cards */
+.info-card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(17, 45, 38, 0.05); /* Forest based border */
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px var(--dt-shadow-hover) !important;
+}
+
+.border-top-teal {
+    border-top: 5px solid var(--dt-teal) !important;
+}
+
+.border-top-primary {
+    border-top: 5px solid var(--dt-primary) !important;
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.custom-list li::before {
+    content: '\f058'; /* FontAwesome check-circle */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 14px;
+}
+
+/* Procedure/Uses Section */
+.procedure-box {
+    border: 1px solid rgba(17, 45, 38, 0.05);
+    border-left: 5px solid var(--dt-primary);
+}
+
+.procedure-list {
+    padding-left: 20px;
+    line-height: 1.8;
+    list-style: none;
+}
+
+.procedure-list li {
+    position: relative;
+    margin-bottom: 16px;
+    padding-left: 25px;
+}
+
+.procedure-list li::before {
+    content: '\f0da'; /* FontAwesome Caret Right */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 18px;
+}

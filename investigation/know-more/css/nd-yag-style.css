@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Nd:YAG Laser Equipment Page Specific Styles (Ruby Red Theme)
+   ========================================================================== */
+
+/* Typography & Base Variables */
+.equipment-info-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --dt-primary: #5c1c22;   /* Deep Burgundy / Navy Replacement */
+    --dt-teal: #d92534;      /* Vibrant Ruby Laser Red / Teal Replacement */
+    --dt-body: #5a4a4b;      /* Warm Slate Gray / Muted Tone */
+    --dt-tint: #fdf5f6;      /* Soft Rose Tint / Background */
+    --dt-text: #85000d;      /* Highlight color */
+}
+ 
+
+p.color-body {
+    color: var(--dt-text) !important;
+}
+/* Base Classes */
+.color-primary { color: var(--dt-primary) !important; }
+.color-teal { color: var(--dt-teal) !important; }
+.color-body { color: var(--dt-body) !important; }
+
+/* Proper targeting to color paragraphs inside elements with .color-body */
+.color-body p, 
+.color-body li {
+    color: var(--dt-text) !important; 
+}
+
+/* Wrapper & Background */
+.content-wrapper {
+    background-color: var(--dt-tint);
+    min-height: calc(100vh - 200px); 
+}
+
+.custom-container {
+    max-width: 1200px;
+}
+
+/* Hero Section */
+.equipment-badge {
+    display: inline-block;
+    background: rgba(217, 37, 52, 0.1); /* Adjusted to match Ruby Red */
+    color: var(--dt-teal);
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.relative-image-container {
+    position: relative;
+    padding: 20px;
+}
+
+.image-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 40px;
+    bottom: 40px;
+    background: linear-gradient(135deg, var(--dt-teal), #ff8a96);
+    border-radius: 20px;
+    z-index: 1;
+    opacity: 0.15;
+}
+
+.main-img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.main-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(217, 37, 52, 0.2) !important;
+}
+
+/* Info Cards */
+.info-card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.border-top-teal {
+    border-top: 5px solid var(--dt-teal) !important;
+}
+
+.border-top-primary {
+    border-top: 5px solid var(--dt-primary) !important;
+}
+
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.custom-list li::before {
+    content: '\f058'; /* FontAwesome check-circle */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--dt-teal);
+    font-size: 14px;
+}
+
+/* Procedure Section */
+.procedure-box {
+    border: 1px solid rgba(0,0,0,0.05);
+    border-left: 5px solid var(--dt-primary);
+}
+
+.procedure-list {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.procedure-list li {
+    margin-bottom: 12px;
+    padding-left: 10px;
+}
+
+.procedure-list li::marker {
+    color: var(--dt-teal);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
