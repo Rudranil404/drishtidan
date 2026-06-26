@@ -15,7 +15,6 @@ body {
     overflow: hidden;
     padding-top: 40px;
     padding-bottom: 120px;
-    padding: 20px;
     font-family: 'Poppins', sans-serif;
     
     background-image: url('../../images/services/bg.jpeg');
@@ -53,10 +52,15 @@ body {
     background: rgba(255, 255, 255, 0.4); 
 }
 
+.equipment-header {
+    padding: 0 15px;
+}
+
 .equipment-main-title {
     font-size: clamp(2.5rem, 5vw, 4rem);
     letter-spacing: -1px;
     line-height: 1.1;
+    margin-bottom: 20px;
 }
 
 /* ==========================================================================
@@ -68,7 +72,7 @@ body {
     max-width: 1400px; 
     aspect-ratio: 1400 / 2200;
     height: auto;
-    margin: 40px auto 0 auto;
+    margin: 20px auto 0 auto;
     z-index: 5;
 }
 
@@ -156,7 +160,6 @@ body {
 #node-eq5 { left: 74.4%; top: 86.4%; } /* Bottom Right */
 #node-eq6 { left: 25.5%; top: 86.4%; } /* Bottom Left */
 
-
 /* Hover States */
 .equipment-node:hover { z-index: 100; }
 .equipment-node:hover .node-circle {
@@ -226,7 +229,7 @@ body {
 .hover-btns {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
     align-items: center;
     opacity: 0;
     pointer-events: none;
@@ -246,35 +249,30 @@ body {
 
 .btns-above {
     position: absolute;
-    bottom: 95px; 
+    bottom: 120px; 
     left: 50%;
-    transform: translate(-50%, 10px); 
+    transform: translate(-50%, 15px); 
 }
 
 /* Bridges downwards towards the circle */
 .btns-above::after {
-    bottom: -35px;
+    bottom: -40px;
 }
 
 .btns-below {
     position: absolute;
-    top: 95px; 
+    top: 120px; 
     left: 50%;
-    transform: translate(-50%, -10px); 
+    transform: translate(-50%, -15px); 
 }
 
 /* Bridges upwards towards the circle */
 .btns-below::after {
-    top: -35px;
+    top: -40px;
 }
 
-/* Hover reveal */
-.equipment-node:hover .btns-above {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translate(-50%, 0);
-}
-
+/* Hover reveal - Slide smoothly into place without overlapping */
+.equipment-node:hover .btns-above,
 .equipment-node:hover .btns-below {
     opacity: 1;
     pointer-events: auto;
@@ -311,22 +309,26 @@ body {
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
-        gap: 60px;
+        gap: 40px; 
         padding-top: 20px !important;
         padding-bottom: 60px; 
     }
     
     .pathway-svg { display: none !important; }
     
-    .equipment-node, .service-node {
+    /* Using Flexbox Gap to strictly enforce spacing and stop overlap */
+    .equipment-node {
         position: relative !important;
         left: auto !important;
         top: auto !important;
         width: 100% !important;
         height: auto;
+        display: flex !important;
         flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px !important; /* Enforces strict non-overlapping space */
         transform: none !important;
-        margin-bottom: 40px !important;
+        margin-bottom: 30px !important;
         z-index: 10 !important; 
         pointer-events: auto !important;
     }
@@ -338,20 +340,20 @@ body {
         width: 140px !important; 
         height: 140px !important;
         order: 2; 
-        margin: 15px auto !important;
+        margin: 0 auto !important; /* Gap handles the spacing now */
     }
     
-    .equipment-title, .node-label {
+    .equipment-title {
         position: relative !important;
         top: auto !important; bottom: auto !important;
         left: auto !important; right: auto !important; transform: none !important;
         font-size: 14px;
         width: 90% !important;
-        margin: 0 auto 10px auto !important;
+        margin: 0 auto !important;
         order: 1; 
     }
     
-    .hover-btns, .service-popup, .popup-actions-floating {
+    .hover-btns {
         position: relative !important;
         top: auto !important; bottom: auto !important;
         left: auto !important; transform: none !important;
@@ -364,14 +366,15 @@ body {
         width: 100% !important;
         flex-wrap: wrap;
         order: 3; 
+        margin: 0 !important;
     }
 
-    .floating-btn, .eq-pill-btn {
+    .eq-pill-btn {
         position: relative !important;
         z-index: 20 !important; 
         pointer-events: auto !important;
         display: inline-flex !important;
-        padding: 12px 20px !important; 
+        padding: 10px 16px !important; 
         margin: 5px !important;
     }
 
@@ -380,7 +383,6 @@ body {
         display: none !important;
     }
 
-    .services-interactive-section.is-focused .blur-overlay,
     .equipment-interactive-section.is-focused .blur-overlay {
         display: none !important;
     }

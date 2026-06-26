@@ -139,11 +139,87 @@ session_start();
         </div>
     </div>
 
+    <div id="leftPopupWrapper" class="popup-wrapper left-popup-side">
+        <div id="leftPopup" class="floating-popup shadow-lg">
+            <button class="close-popup" onclick="togglePopup('left', 'minimize')">
+                <i class="fa-solid fa-minus"></i>
+            </button>
+            <div class="popup-content text-center">
+                <h6 class="fw-bold text-primary mb-3 border-bottom pb-2 lh-sm" style="font-size: 15px;">PLEASE COME<br>WITH APPOINTMENT ONLY</h6>
+                
+                <a href="tel:9733473421" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
+                    <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                        <i class="fa-solid fa-phone fs-5 text-info"></i>
+                    </div>
+                    <span class="fw-bold" style="font-size: 14px;">CALL- 9733473421</span>
+                </a>
+                
+                <a href="https://wa.me/919733473421" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
+                    <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                        <i class="fa-brands fa-whatsapp fs-4" style="color: #25D366;"></i>
+                    </div>
+                    <span class="fw-bold" style="font-size: 14px;">WhatsApp-9733473421</span>
+                </a>
+
+                <a href="https://maps.app.goo.gl/khcGzBfmcWEFAfMx8" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none popup-link">
+                    <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                        <i class="fa-solid fa-location-dot fs-5 text-danger"></i>
+                    </div>
+                    <span class="fw-bold" style="font-size: 14px;">LOCATION</span>
+                </a>
+                
+            </div>
+        </div>
+        <div id="leftPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('left', 'expand')" style="display: none;">
+            <i class="fa-solid fa-calendar-check"></i> 
+            <span class="trigger-text">Appointment Info</span>
+        </div>
+    </div>
+    
+    <div id="rightPopupWrapper" class="popup-wrapper right-popup-side">
+        <div id="rightPopup" class="floating-popup shadow-lg">
+            <button class="close-popup" onclick="togglePopup('right', 'minimize')">
+                <i class="fa-solid fa-minus"></i>
+            </button>
+            <div class="popup-content text-center">
+                <h6 class="fw-bold text-primary mb-3 border-bottom pb-2">VISITING HOURS</h6>
+                <div class="mb-3">
+                    <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">MORNING</span>
+                    <span class="d-block fw-bold text-dark" style="font-size: 14px;">8:00 AM TO 2:00 PM</span>
+                </div>
+                <div>
+                    <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">EVENING</span>
+                    <span class="d-block fw-bold text-dark" style="font-size: 14px;">4:30 PM TO 6:30 PM</span>
+                    <span class="d-block fw-bold mt-1 style-closed-label" style="color: #ff3333; font-size: 12px;">(SUNDAY CLOSED)</span>
+                </div>
+            </div>
+        </div>
+        <div id="rightPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('right', 'expand')" style="display: none;">
+            <i class="fa-solid fa-clock"></i> 
+            <span class="trigger-text">Visiting Hours</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script>
+        function togglePopup(side, action) {
+            const mainBox = document.getElementById(side + 'Popup');
+            const minBox = document.getElementById(side + 'PopupMinimized');
+            
+            if (action === 'minimize') {
+                mainBox.style.display = 'none';
+                minBox.style.display = 'flex';
+            } else {
+                minBox.style.display = 'none';
+                mainBox.style.display = 'block';
+            }
+        }
+
         document.addEventListener("DOMContentLoaded", function() {
             const section = document.getElementById('equipmentSection');
             const nodes = document.querySelectorAll('.equipment-node');
 
+            // Handle Node Interactions
             nodes.forEach(node => {
                 node.addEventListener('mouseenter', () => {
                     section.classList.add('is-focused');
@@ -155,6 +231,7 @@ session_start();
                 });
             });
 
+            // Parallax Desktop Only
             if (window.innerWidth > 991) {
                 const svgLine = document.querySelector('.pathway-svg');
                 let targetX = 0, targetY = 0;
@@ -178,18 +255,21 @@ session_start();
                     const x = Number(currentX.toFixed(1));
                     const y = Number(currentY.toFixed(1));
 
-                    svgLine.style.transform = `translate3d(${x * -0.5}px, ${y * -0.5}px, 0)`;
+                    if (svgLine) {
+                        svgLine.style.transform = `translate3d(${x * -0.5}px, ${y * -0.5}px, 0)`;
+                    }
 
                     nodes.forEach((node, index) => {
                         const modifier = index % 2 === 0 ? 1 : -1;
                         const circle = node.querySelector('.node-circle');
                         const isHovered = node.classList.contains('active-node');
                         
-                        // Retain both CSS centering AND hover scaling dynamically
                         const scaleTransform = isHovered ? "scale(1.1)" : "scale(1)";
                         
-                        circle.style.transition = "none"; 
-                        circle.style.transform = `translate(-50%, -50%) translate3d(${x * modifier * 0.8}px, ${y * modifier * 0.8}px, 0) ${scaleTransform}`;
+                        if (circle) {
+                            circle.style.transition = "none"; 
+                            circle.style.transform = `translate(-50%, -50%) translate3d(${x * modifier * 0.8}px, ${y * modifier * 0.8}px, 0) ${scaleTransform}`;
+                        }
                     });
 
                     if (Math.abs(targetX - currentX) > 0.05 || Math.abs(targetY - currentY) > 0.05) {
@@ -209,109 +289,16 @@ session_start();
                     
                     nodes.forEach(node => {
                         const circle = node.querySelector('.node-circle');
-                        setTimeout(() => {
-                            circle.style.transition = "transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease";
-                            circle.style.transform = `translate(-50%, -50%) scale(1)`; 
-                        }, 50);
+                        if (circle) {
+                            setTimeout(() => {
+                                circle.style.transition = "transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease";
+                                circle.style.transform = `translate(-50%, -50%) scale(1)`; 
+                            }, 50);
+                        }
                     });
                 });
             }
         });
     </script>
-    <div id="leftPopupWrapper" class="popup-wrapper left-popup-side">
-    <div id="leftPopup" class="floating-popup shadow-lg">
-        <button class="close-popup" onclick="togglePopup('left', 'minimize')">
-            <i class="fa-solid fa-minus"></i>
-        </button>
-        <div class="popup-content text-center">
-            <h6 class="fw-bold text-primary mb-3 border-bottom pb-2 lh-sm" style="font-size: 15px;">PLEASE COME<br>WITH APPOINTMENT ONLY</h6>
-            
-            <a href="tel:9733473421" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
-                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
-                    <i class="fa-solid fa-phone fs-5 text-info"></i>
-                </div>
-                <span class="fw-bold" style="font-size: 14px;">CALL- 9733473421</span>
-            </a>
-            
-            <a href="https://wa.me/919733473421" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
-                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
-                    <i class="fa-brands fa-whatsapp fs-4" style="color: #25D366;"></i>
-                </div>
-                <span class="fw-bold" style="font-size: 14px;">WhatsApp-9733473421</span>
-            </a>
-
-            <a href="https://maps.app.goo.gl/khcGzBfmcWEFAfMx8" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none popup-link">
-                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
-                    <i class="fa-solid fa-location-dot fs-5 text-danger"></i>
-                </div>
-                <span class="fw-bold" style="font-size: 14px;">LOCATION</span>
-            </a>
-            
-        </div>
-    </div>
-    <div id="leftPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('left', 'expand')" style="display: none;">
-        <i class="fa-solid fa-calendar-check"></i> 
-        <span class="trigger-text">Appointment Info</span>
-    </div>
-</div>
-<div id="rightPopupWrapper" class="popup-wrapper right-popup-side">
-    <div id="rightPopup" class="floating-popup shadow-lg">
-        <button class="close-popup" onclick="togglePopup('right', 'minimize')">
-            <i class="fa-solid fa-minus"></i>
-        </button>
-        <div class="popup-content text-center">
-            <h6 class="fw-bold text-primary mb-3 border-bottom pb-2">VISITING HOURS</h6>
-            <div class="mb-3">
-                <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">MORNING</span>
-                <span class="d-block fw-bold text-dark" style="font-size: 14px;">8:00 AM TO 2:00 PM</span>
-            </div>
-            <div>
-                <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">EVENING</span>
-                <span class="d-block fw-bold text-dark" style="font-size: 14px;">4:30 PM TO 6:30 PM</span>
-                <span class="d-block fw-bold mt-1 style-closed-label" style="color: #ff3333; font-size: 12px;">(SUNDAY CLOSED)</span>
-            </div>
-        </div>
-    </div>
-    <div id="rightPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('right', 'expand')" style="display: none;">
-        <i class="fa-solid fa-clock"></i> 
-        <span class="trigger-text">Visiting Hours</span>
-    </div>
-</div>
-<script>
-    function togglePopup(side, action) {
-            const mainBox = document.getElementById(side + 'Popup');
-            const minBox = document.getElementById(side + 'PopupMinimized');
-            
-            if (action === 'minimize') {
-                mainBox.style.display = 'none';
-                minBox.style.display = 'flex';
-            } else {
-                minBox.style.display = 'none';
-                mainBox.style.display = 'block';
-            }
-        }
-</script>
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        const nodes = document.querySelectorAll('.service-node');
-        const section = document.querySelector('.services-interactive-section');
-        const pathwayMap = document.getElementById('pathwayMap');
-
-        nodes.forEach(node => {
-            node.addEventListener('mouseenter', () => {
-                if(section) section.classList.add('is-focused');
-                if(pathwayMap) pathwayMap.classList.add('focus-mode');
-                node.classList.add('active-node');
-                document.body.classList.add('service-focus-active'); 
-            });
-            node.addEventListener('mouseleave', () => {
-                if(section) section.classList.remove('is-focused');
-                if(pathwayMap) pathwayMap.classList.remove('focus-mode');
-                node.classList.remove('active-node');
-                document.body.classList.remove('service-focus-active'); 
-            });
-        });
-    });
-</script>
 </body>
 </html>
