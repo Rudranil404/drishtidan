@@ -64,7 +64,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <li class="nav-item"><a class="nav-link text-white text-nowrap" href="#">ABOUT</a></li>
                     <a class="nav-link text-white text-nowrap" href="services/services.php">SERVICES</a>
                     <li class="nav-item"><a class="nav-link text-white text-nowrap" href="investigation/investigative-equipment.php">INVESTIGATIVE EQUIPMENT</a></li>
-                    <li class="nav-item"><a class="nav-link text-white text-nowrap" href="#">KNOWLEDGE/FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white text-nowrap" href="faq/faq.php">KNOWLEDGE/FAQ</a></li>
                 </ul>
             </div>
         </div>

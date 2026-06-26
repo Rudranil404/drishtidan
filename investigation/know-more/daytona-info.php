@@ -163,5 +163,108 @@
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <div id="leftPopupWrapper" class="popup-wrapper left-popup-side">
+    <div id="leftPopup" class="floating-popup shadow-lg">
+        <button class="close-popup" onclick="togglePopup('left', 'minimize')">
+            <i class="fa-solid fa-minus"></i>
+        </button>
+        <div class="popup-content text-center">
+            <h6 class="fw-bold text-primary mb-3 border-bottom pb-2 lh-sm" style="font-size: 15px;">PLEASE COME<br>WITH APPOINTMENT ONLY</h6>
+            
+            <a href="tel:9733473421" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
+                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                    <i class="fa-solid fa-phone fs-5 text-info"></i>
+                </div>
+                <span class="fw-bold" style="font-size: 14px;">CALL- 9733473421</span>
+            </a>
+            
+            <!-- Added mb-3 here to space out the new location link -->
+            <a href="https://wa.me/919733473421" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none mb-3 popup-link">
+                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                    <i class="fa-brands fa-whatsapp fs-4" style="color: #25D366;"></i>
+                </div>
+                <span class="fw-bold" style="font-size: 14px;">WhatsApp-9733473421</span>
+            </a>
+
+            <!-- NEW LOCATION LINK -->
+            <a href="https://maps.app.goo.gl/khcGzBfmcWEFAfMx8" target="_blank" class="d-flex align-items-center justify-content-center text-dark text-decoration-none popup-link">
+                <div class="popup-icon-box bg-light rounded-circle me-2 d-flex align-items-center justify-content-center">
+                    <i class="fa-solid fa-location-dot fs-5 text-danger"></i>
+                </div>
+                <span class="fw-bold" style="font-size: 14px;">LOCATION</span>
+            </a>
+            
+        </div>
+    </div>
+    <div id="leftPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('left', 'expand')" style="display: none;">
+        <i class="fa-solid fa-calendar-check"></i>&nbsp;
+        <span class="trigger-text">Appointment Info</span>
+    </div>
+</div>
+<div id="rightPopupWrapper" class="popup-wrapper right-popup-side">
+    <div id="rightPopup" class="floating-popup shadow-lg">
+        <button class="close-popup" onclick="togglePopup('right', 'minimize')">
+            <i class="fa-solid fa-minus"></i>
+        </button>
+        <div class="popup-content text-center">
+            <h6 class="fw-bold text-primary mb-3 border-bottom pb-2">VISITING HOURS</h6>
+            <div class="mb-3">
+                <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">MORNING</span>
+                <span class="d-block fw-bold text-dark" style="font-size: 14px;">8:00 AM TO 2:00 PM</span>
+            </div>
+            <div>
+                <span class="d-block fw-bold text-dark-blue" style="font-size: 13px;">EVENING</span>
+                <span class="d-block fw-bold text-dark" style="font-size: 14px;">4:30 PM TO 6:30 PM</span>
+                <span class="d-block fw-bold mt-1 style-closed-label" style="color: #ff3333; font-size: 12px;">(SUNDAY CLOSED)</span>
+            </div>
+        </div>
+    </div>
+    <div id="rightPopupMinimized" class="minimized-trigger shadow-lg" onclick="togglePopup('right', 'expand')" style="display: none;">
+        <i class="fa-solid fa-clock"></i>&nbsp;
+        <span class="trigger-text">Visiting Hours</span>
+    </div>
+</div>
+<script>
+    function togglePopup(side, action) {
+            const mainBox = document.getElementById(side + 'Popup');
+            const minBox = document.getElementById(side + 'PopupMinimized');
+            
+            if (action === 'minimize') {
+                mainBox.style.display = 'none';
+                minBox.style.display = 'flex';
+            } else {
+                minBox.style.display = 'none';
+                mainBox.style.display = 'block';
+            }
+        }
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const nodes = document.querySelectorAll('.service-node');
+        const section = document.querySelector('.services-interactive-section');
+        const pathwayMap = document.getElementById('pathwayMap');
+
+        nodes.forEach(node => {
+            node.addEventListener('mouseenter', () => {
+                // Activate blur mode
+                section.classList.add('is-focused');
+                pathwayMap.classList.add('focus-mode');
+                node.classList.add('active-node');
+                
+                // NEW: Tell the whole page we are in focus mode
+                document.body.classList.add('service-focus-active'); 
+            });
+            node.addEventListener('mouseleave', () => {
+                // Remove blur mode
+                section.classList.remove('is-focused');
+                pathwayMap.classList.remove('focus-mode');
+                node.classList.remove('active-node');
+                
+                // NEW: Remove page focus mode
+                document.body.classList.remove('service-focus-active'); 
+            });
+        });
+    });
+</script>
 </body>
 </html>
