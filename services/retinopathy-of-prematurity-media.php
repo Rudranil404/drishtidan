@@ -45,7 +45,7 @@ session_start();
                     <li class="nav-item"><a class="nav-link text-white text-nowrap" href="#">ABOUT</a></li>
                     <li class="nav-item"><a class="nav-link text-white text-nowrap" href="services.php" style="color: #7dd0da !important;">SERVICES</a></li>
                     <li class="nav-item"><a class="nav-link text-white text-nowrap" href="../investigation/investigative-equipment.php">INVESTIGATIVE EQUIPMENT</a></li>
-                    <li class="nav-item"><a class="nav-link text-white text-nowrap" href="#">KNOWLEDGE/FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white text-nowrap" href="../faq/faq.php">KNOWLEDGE/FAQ</a></li>
                 </ul>
             </div>
         </div>

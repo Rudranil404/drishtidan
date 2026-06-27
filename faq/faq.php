@@ -75,7 +75,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Diabetic Retinopathy"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/diabetic-retinopathy.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/diabetic-retinopathy-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 
@@ -84,7 +84,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Glaucoma"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/glaucoma.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/glaucoma-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 
@@ -93,7 +93,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Hypertensive Retinopathy"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/hypertensive-retinopathy.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/hypertensive-retinopathy-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 
@@ -102,7 +102,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Intraocular Pressure Measurement"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/iop-measurement.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/iop-measurement-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 
@@ -111,7 +111,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg1.jpg" alt="Retinopathy of Prematurity"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/rop.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/rop-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 
@@ -120,7 +120,7 @@ session_start();
                 <div class="node-circle"><img src="../images/investigation/invimg2.jpg" alt="Ultrasound Imaging"></div>
                 <div class="hover-btns btns-below">
                     <a href="know-more/ultrasound-bscan.php" class="eq-pill-btn"><i class="fa-solid fa-info-circle"></i> <span>Know more</span></a>
-                    <a href="media-pages/ultrasound-bscan-media.php" class="eq-pill-btn"><i class="fa-solid fa-images"></i> <span>Photos & videos</span></a>
+                    
                 </div>
             </div>
 

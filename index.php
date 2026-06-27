@@ -161,9 +161,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
                             <h6 class="fw-bold text-dark-blue">Comprehensive Eye Examination</h6>
-                            <p class="small text-muted">We provide complete eye examination, starting from vision testing to evaluating the back of the eye.</p>
-                        </div>
-                        <a href="#" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
+                            <p class="small text-muted">Every patient coming to our centre is examined in depth for assessment of visual acuity, eye muscle movement, peripheral vision, and intra ocular pressure using the latest screening methods for vision assessment , slit lamp microscope and non-contact tonometer . Beyond vision correction, screening for eye diseases like glaucoma and cataracts and warning signs of systemic diseases like diabetes and high blood pressure also done as part of our consultation.</div>
+                        <a href="services/comprehensive-eye-exam.php" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
                     </div>
                 </div>
             </div>
@@ -172,10 +171,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <img src="images/services/img2.jpg" class="card-img-top" alt="Vision Test">
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
-                            <h6 class="fw-bold text-dark-blue">Computerized Vision Test</h6>
-                            <p class="small text-muted">Accurate computerized vision testing with the latest and most advanced Auto Refractometer and Phoropter.</p>
+                            <h6 class="fw-bold text-dark-blue">Diabetic Retinopathy Evalution</h6>
+                            <p class="small text-muted">We advise a yearly check up of all diabetics as a preventive measure to rule out any diabetic retinopathy. Regular monitoring is done at our day care centre. A diabetic retinopathy check-up involves a dilated eye exam to check the back of your eye(retina) for signs of damage. The exam may include a vision test, measurement of intraocular pressure, and possibly more advanced tests like Optical Coherence Tomography (OCT) and retinal imaging using fundus camera.</p>
                         </div>
-                        <a href="#" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
+                        <a href="services/diabetic-retinopathy.php" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
                     </div>
                 </div>
             </div>
@@ -184,15 +183,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <img src="images/services/img3.jpg" class="card-img-top" alt="Surgery">
                     <div class="card-body d-flex flex-column justify-content-between">
                         <div>
-                            <h6 class="fw-bold text-dark-blue">Cataract Surgery</h6>
-                            <p class="small text-muted">Micro incision surgery for your cataract with rapid visual recovery for almost any underlying ocular condition.</p>
-                        </div>
-                        <a href="#" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
+                            <h6 class="fw-bold text-dark-blue">Glaucoma Treatment</h6>
+                            <p class="small text-muted">Every patient attending OPD at our centre ,is screened for glaucoma as a part of the routine examination. We use a non-contact tonometer ,I care tonometer to check eye pressure ,and the Goldman’s Applanation tonometer, which is the gold standard, to follow up and monitor intra ocular pressures.</div>
+                        <a href="services/glaucoma-treatment.php" class="text-info text-decoration-none fw-bold small mt-2 d-inline-block">KNOW MORE</a>
                     </div>
                 </div>
             </div>
         </div>
-        <a class="btn btn-outline-info rounded-pill px-4 mt-4" href="services.php">VIEW ALL</a>
+        <a class="btn btn-outline-info rounded-pill px-4 mt-4" href="services/services.php">VIEW ALL</a>
 
     </section>
 
