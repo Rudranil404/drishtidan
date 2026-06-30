@@ -119,11 +119,11 @@
                     
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading1">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <button class="accordion-button collapsed" type="button"    aria-controls="collapse1">
                                 Who Is at Risk for Glaucoma?
                             </button>
                         </h2>
-                        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Some people have a higher than normal risk of getting glaucoma.
                                 <ul class="mt-2">
@@ -142,11 +142,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse2"  aria-controls="collapse2">
                                 What are theTypes of glaucoma?
                             </button>
                         </h2>
-                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+                        <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <strong>Open-angle glaucoma :</strong> This is the most common type of glaucoma. It happens gradually. With open-angle glaucoma, there are no warning signs or obvious symptoms in the early stages. Most people with open-angle glaucoma do not notice any change in their vision until the damage is quite severe. This is why glaucoma is called the “silent thief of sight.” Having regular eye exams can help your ophthalmologist find this disease before you lose vision.
                                 <br><br>
@@ -170,11 +170,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading3">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse3"  aria-controls="collapse3">
                                 Glaucoma Diagnosis
                             </button>
                         </h2>
-                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+                        <div id="collapse3" class="accordion-collapse collapse show" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 The only sure way to diagnose glaucoma is with a complete eye exam.
                                 <ul class="mt-2">
@@ -191,11 +191,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading4">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse4"  aria-controls="collapse4">
                                 Can Glaucoma Be Stopped?
                             </button>
                         </h2>
-                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+                        <div id="collapse4" class="accordion-collapse collapse show" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Glaucoma damage is permanent—it cannot be reversed. But medicine and surgery help to stop further damage.
                                 <br><br>
@@ -210,11 +210,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading5">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse5"  aria-controls="collapse5">
                                 Your Role in Glaucoma Treatment
                             </button>
                         </h2>
-                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+                        <div id="collapse5" class="accordion-collapse collapse show" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Treating glaucoma successfully is a team effort between you and your ophthalmologist. It is up to you to follow your doctor’s instructions and use your eye drops. Once you are taking medications for glaucoma, your ophthalmologist will want to see you regularly. You can expect to visit your ophthalmologist about every 3 to 6 months. However, this can vary depending on your treatment needs.
                                 <br><br>
@@ -225,11 +225,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading6">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse6"  aria-controls="collapse6">
                                 গ্লুকোমা কি?
                             </button>
                         </h2>
-                        <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
+                        <div id="collapse6" class="accordion-collapse collapse show" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 অপটিক স্নায়ু চোখের একটি গুরুত্বপূর্ণ অংশ যা ভালো দৃষ্টিশক্তির জন্য অত্যাবশ্যক। গ্লুকোমা চোখের রোগের একটি গ্রুপ যা অপটিক স্নায়ুকে প্রভাবিত করে এবং বয়স্ক প্রাপ্তবয়স্কদের মধ্যে অন্ধত্বের অন্যতম প্রধান কারণ। এই ক্ষতিটি প্রায়শই চোখের মধ্যে উচ্চ চাপের সাথে যুক্ত হয়, যদিও গ্লুকোমা চোখের স্বাভাবিক চাপের মাত্রার সাথেও বিকাশ করতে পারে।একে কালো ছানিও বলা হয়।
                             </div>
@@ -238,11 +238,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading7">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse7"  aria-controls="collapse7">
                                 গ্লুকোমার লক্ষণগুলি কী কী?
                             </button>
                         </h2>
-                        <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
+                        <div id="collapse7" class="accordion-collapse collapse show" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 গ্লুকোমাসাধারণতউপসর্গবিহীনথাকে।বেশিরভাগ ক্ষেত্রে, দৃষ্টিশক্তি হ্রাস ধীরে ধীরে ঘটে এবং উন্নত পর্যায়ে না যাওয়া পর্যন্ত অলক্ষিত থাকে।এগুলি সনাক্ত হওয়া গ্লাউকোমার ধরণ এবং পর্যায় অনুযায়ী ভিন্ন হতে পারে।
                                 <br><br>
@@ -266,11 +266,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading8">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse8"  aria-controls="collapse8">
                                 গ্লুকোমার ঝুঁকির কারণগুলি কী কী?
                             </button>
                         </h2>
-                        <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
+                        <div id="collapse8" class="accordion-collapse collapse show" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>উচ্চ অভ্যন্তরীণ চোখের চাপ (ইন্ট্রাওকুলার চাপ)</li>
@@ -287,11 +287,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading9">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse9"  aria-controls="collapse9">
                                 গ্লুকোমা কিভাবে নির্ণয় করা হয়?
                             </button>
                         </h2>
-                        <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
+                        <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>ভিজ্যুয়াল ফিল্ড পরীক্ষা</li>
@@ -308,11 +308,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading10">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse10"  aria-controls="collapse10">
                                 গ্লুকোমার চিকিৎসা কী?
                             </button>
                         </h2>
-                        <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
+                        <div id="collapse10" class="accordion-collapse collapse show" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 গ্লুকোমা এবং এর ক্ষতি বিপরীত করা যাবে না। নিয়মিত চেকআপ এবং চিকিত্সার উদ্দেশ্য দৃষ্টিশক্তি হ্রাস বা প্রতিরোধে সহায়তা করা।
                                 <ul class="mt-2">
@@ -329,11 +329,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading11">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse11"  aria-controls="collapse11">
                                 গ্লুকোমা প্রতিরোধের উপায় কী কী?
                             </button>
                         </h2>
-                        <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="heading11" data-bs-parent="#faqAccordion">
+                        <div id="collapse11" class="accordion-collapse collapse show" aria-labelledby="heading11" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 যদিও গ্লুকোমা সম্পূর্ণরূপে প্রতিরোধ করা যায় না, তবে প্রাথমিক পর্যায়ে সনাক্তকরণ এবং জীবনযাত্রার পরিবর্তনগুলি এর অগ্রগতি ধীর করতে পারে।
                                 <ul class="mt-2">

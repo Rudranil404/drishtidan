@@ -118,11 +118,11 @@
                     
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading1">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <button class="accordion-button collapsed" type="button"    aria-controls="collapse1">
                                 Is it painful procedure?
                             </button>
                         </h2>
-                        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 No, the test is painless. Anesthetic drops may be used to numb the eye, and a gel is applied to the eyelid or directly onto the eye surface, allowing a probe to gently move over the area.
                             </div>
@@ -131,11 +131,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse2"  aria-controls="collapse2">
                                 What are the risks?
                             </button>
                         </h2>
-                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+                        <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 The procedure is safe and does not use radiation. It is very safe, although some might experience temporary discomfort, sensitivity, or minor blurring from the gel.No other major side effects.
                             </div>
@@ -144,11 +144,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading3">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse3"  aria-controls="collapse3">
                                 Any special preparation needed?
                             </button>
                         </h2>
-                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+                        <div id="collapse3" class="accordion-collapse collapse show" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 No special preparation is required.
                             </div>
@@ -157,11 +157,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading4">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse4"  aria-controls="collapse4">
                                 How long does it take?
                             </button>
                         </h2>
-                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+                        <div id="collapse4" class="accordion-collapse collapse show" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Most scans take about 10–15 minutes.
                             </div>
@@ -170,11 +170,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading5">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse5"  aria-controls="collapse5">
                                 What are the common reasons for eye ultrasonography?
                             </button>
                         </h2>
-                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+                        <div id="collapse5" class="accordion-collapse collapse show" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>Media opacities When cataracts, hyphema (blood in the anterior chamber), corneal opacities, or severe vitreous hemorrhage suspected.</li>
@@ -188,11 +188,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading6">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse6"  aria-controls="collapse6">
                                 পরীক্ষাটি কীভাবে করা হয়?
                             </button>
                         </h2>
-                        <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
+                        <div id="collapse6" class="accordion-collapse collapse show" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 এইপরীক্ষাটি বেশিরভাগক্ষেত্রে চক্ষুবিশেষজ্ঞের কার্যালয়েঅথবা কোনোহাসপাতাল বাক্লিনিকের চক্ষুবিভাগে করাহয়ে থাকে।<br><br>
                                 চেতনানাশকড্রপ দিয়েআপনার চোখঅবশ করাহয়।আল্ট্রাসাউন্ড উচ্চ কম্পাঙ্কের শব্দ তরঙ্গ ব্যবহার করে যা চোখের মধ্য দিয়ে যায়। এই শব্দ তরঙ্গের প্রতিফলন (প্রতিধ্বনি) চোখের গঠনের একটি চিত্র তৈরি করে। চোখের পাতার ত্বকে একটি জেল লাগানো হয়। পরীক্ষাটি করার জন্য বি-স্ক্যান প্রোবটি আলতোভাবে চোখের পাতার উপর রাখা হয়।
@@ -202,11 +202,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading7">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse7"  aria-controls="collapse7">
                                 পরীক্ষার জন্য বিশেষ কি প্রস্তুতি প্রয়োজন?
                             </button>
                         </h2>
-                        <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
+                        <div id="collapse7" class="accordion-collapse collapse show" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 এইপরীক্ষারজন্যকোনোবিশেষপ্রস্তুতিরপ্রয়োজননেই।
                             </div>
@@ -215,11 +215,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading8">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse8"  aria-controls="collapse8">
                                 এই পরীক্ষার ঝুঁকি কি?
                             </button>
                         </h2>
-                        <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
+                        <div id="collapse8" class="accordion-collapse collapse show" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 সামগ্রিকভাবে, আল্ট্রাসাউন্ড পরীক্ষা নিরাপদ।অস্বস্তি বা ব্যথার মতো কিছু পার্শ্ব প্রতিক্রিয়া সৃষ্টি করতে পারে।কর্নিয়ায় আঁচড়লাগা এড়াতে,অ্যানেস্থেটিকের প্রভাবশেষ নাহওয়া পর্যন্ত (প্রায় ১৫মিনিট) অবশকরা চোখঘষবেন না।অন্য কোনোঝুঁকি নেই।
                             </div>
@@ -228,11 +228,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading9">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse9"  aria-controls="collapse9">
                                 আল্ট্রাসাউন্ড-এর প্রধান লক্ষণসমূহ অথবা কি কি কারণ?
                             </button>
                         </h2>
-                        <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
+                        <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>ঘন ছানি বা কর্নিয়ার অস্বচ্ছতা যখন চোখের ভেতরটা (পিছনের অংশ) ঠিকমতো দেখা যায় না.</li>

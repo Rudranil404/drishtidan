@@ -115,11 +115,11 @@
                     
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading1">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <button class="accordion-button collapsed" type="button"    aria-controls="collapse1">
                                 ডায়াবেটিক রেটিনোপ্যাথি হলে কী কী উপসর্গ হয়?
                             </button>
                         </h2>
-                        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 আপনার ডায়াবেটিক রেটিনোপ্যাথি হতে পারে এবং আপনি তা জানেন না। কারণ প্রাথমিক পর্যায়ে প্রায়শই এর কোনও লক্ষণ থাকে না। কিন্তু অবস্থা আরও খারাপ হলে দৃষ্টি বিকৃত হতে পারে এবং চূড়ান্ত পর্যায়ে অন্ধত্বও হতে পারে।
                                 <ul class="mt-2">
@@ -138,11 +138,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse2"  aria-controls="collapse2">
                                 ডায়াবেটিক চোখের রোগের কী কী দুটি পর্যায়?
                             </button>
                         </h2>
-                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+                        <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <strong>এনপিডিআর (নন-প্রোলিফারেটিভ ডায়াবেটিক রেটিনোপ্যাথি):</strong><br>
                                 এটি ডায়াবেটিক চোখের রোগের প্রাথমিক পর্যায়। ডায়াবেটিসে আক্রান্ত অনেকেরই এটি থাকে। NPDR-এর মাধ্যমে, ক্ষুদ্র রক্তনালীগুলি লিক হয়ে যায়, যার ফলে রেটিনা ফুলে যায়। যখন ম্যাকুলা ফুলে যায়, তখন একে ম্যাকুলার এডিমা বলা হয়। ডায়াবেটিসে আক্রান্ত ব্যক্তিদের দৃষ্টিশক্তি হারানোর এটিই সবচেয়ে সাধারণ কারণ। কখনও কখনও এক্সুডেটস নামক ক্ষুদ্র কণা রেটিনায় তৈরি হতে পারে। এগুলি আপনার দৃষ্টিশক্তিকেও প্রভাবিত করতে পারে। যদি আপনার NPDR থাকে, তাহলে আপনার দৃষ্টি ঝাপসা হবে।
@@ -155,11 +155,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading3">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse3"  aria-controls="collapse3">
                                 ডায়াবেটিক রেটিনোপ্যাথি রোগ নির্ণয় কিভাবে সম্ভব?
                             </button>
                         </h2>
-                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+                        <div id="collapse3" class="accordion-collapse collapse show" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 আপনার চোখের মণিকে প্রসারিত (প্রশস্ত) করার জন্য আপনার চোখে ড্রপ দেওয়া হবে। এটি আমাদের একটি বিশেষ লেন্সের মাধ্যমে আপনার চোখের ভেতরের অংশ দেখতে সাহায্য করবে।<br><br>
                                 রেটিনা ঘনিষ্ঠভাবে দেখার জন্য অপটিক্যাল কোহেরেন্স টোমোগ্রাফি (OCT) করা হতে পারে। একটি মেশিন রেটিনা স্ক্যান করে এবং এর পুরুত্বের বিস্তারিত ছবি প্রদান করে। এটি আমাদের আপনার ম্যাকুলার ফোলাভাব খুঁজে পেতে এবং পরিমাপ করতে সাহায্য করে।<br><br>
@@ -171,11 +171,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading4">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse4"  aria-controls="collapse4">
                                 ডায়াবেটিক রেটিনোপ্যাথি কি দূর হতে পারে?
                             </button>
                         </h2>
-                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+                        <div id="collapse4" class="accordion-collapse collapse show" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 আপনার চক্ষু বিশেষজ্ঞ আপনার চোখে কী দেখেন তার উপর ভিত্তি করে আপনার চিকিৎসা করা হবে। চিকিৎসার বিকল্পগুলির মধ্যে অন্তর্ভুক্ত থাকতে পারে:
                                 <ul class="mt-2" style="list-style-type: none; padding-left: 0;">
@@ -190,11 +190,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading5">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse5"  aria-controls="collapse5">
                                 ডায়াবেটিক রেটিনোপ্যাথি থেকে দৃষ্টিশক্তি হ্রাস রোধ করার উপায় কী কী?
                             </button>
                         </h2>
-                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+                        <div id="collapse5" class="accordion-collapse collapse show" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>যদি আপনার ডায়াবেটিস থাকে, তাহলে আপনার রক্তে শর্করার মাত্রা নিয়ন্ত্রণ করার বিষয়ে আপনার প্রাথমিক চিকিৎসা প্রদানকারী ডাক্তারের সাথে কথা বলুন। উচ্চ রক্তে শর্করার মাত্রা রেটিনার রক্তনালীগুলিকে ক্ষতিগ্রস্ত করে।</li>
@@ -209,11 +209,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading6">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse6"  aria-controls="collapse6">
                                 What is diabetic retinopathy?
                             </button>
                         </h2>
-                        <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
+                        <div id="collapse6" class="accordion-collapse collapse show" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Diabetic retinopathy is an eye condition that can cause vision loss and blindness in people who have diabetes. It affects blood vessels in the retina (the light-sensitive layer of tissue in the back of your eye).
                             </div>
@@ -222,11 +222,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading7">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse7"  aria-controls="collapse7">
                                 What are the symptoms?
                             </button>
                         </h2>
-                        <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
+                        <div id="collapse7" class="accordion-collapse collapse show" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Early stages may have no symptoms. As the condition progresses, you may experience:
                                 <ul class="mt-2">
@@ -243,11 +243,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading8">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse8"  aria-controls="collapse8">
                                 How it affects Retina?
                             </button>
                         </h2>
-                        <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
+                        <div id="collapse8" class="accordion-collapse collapse show" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Over time, too much sugar in your blood causes damage to the tiny blood vessels that nourish the retina, cutting off its blood supply. In advanced stages of diabetic retinopathy, the eye tries to grow new blood vessels. These new blood vessels don't develop correctly and can leak or bleed easily.
                                 <br><br>
@@ -260,11 +260,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading9">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse9"  aria-controls="collapse9">
                                 Key risk factors for diabetic retinopathy include-
                             </button>
                         </h2>
-                        <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
+                        <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>having diabetes for a long time</li>
@@ -282,11 +282,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading10">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse10"  aria-controls="collapse10">
                                 Diabetic Retinopathy Diagnosis?
                             </button>
                         </h2>
-                        <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
+                        <div id="collapse10" class="accordion-collapse collapse show" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Drops will be put in your eye to dilate (widen) your pupil. This allows your ophthalmologist to look through a special lens to see the inside of your eye.<br><br>
                                 Your doctor may do optical coherence tomography (OCT) to look closely at the retina. A machine scans the retina and provides detailed images of its thickness. This helps your doctor find and measure swelling of your macula.<br><br>
@@ -298,11 +298,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading11">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse11"  aria-controls="collapse11">
                                 Diabetic Retinopathy treatment?
                             </button>
                         </h2>
-                        <div id="collapse11" class="accordion-collapse collapse" aria-labelledby="heading11" data-bs-parent="#faqAccordion">
+                        <div id="collapse11" class="accordion-collapse collapse show" aria-labelledby="heading11" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Your treatment is based on what your ophthalmologist sees in your eyes. Treatment options may include:
                                 <ul class="mt-2" style="list-style-type: none; padding-left: 0;">
@@ -317,11 +317,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading12">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse12" aria-expanded="false" aria-controls="collapse12">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse12"  aria-controls="collapse12">
                                 Prevention Tips for Diabetic Retinopathy?
                             </button>
                         </h2>
-                        <div id="collapse12" class="accordion-collapse collapse" aria-labelledby="heading12" data-bs-parent="#faqAccordion">
+                        <div id="collapse12" class="accordion-collapse collapse show" aria-labelledby="heading12" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>Diabetes can cause retinopathy, or damaged blood vessels in the backs of your eyes. You may have no symptoms at first. If it worsens, you can lose your eyesight. Once a year, get a dilated eye exam from an ophthalmologist.</li>

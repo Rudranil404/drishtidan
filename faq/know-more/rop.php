@@ -116,11 +116,11 @@
                     
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading1">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <button class="accordion-button collapsed" type="button"    aria-controls="collapse1">
                                 রেটিনোপ্যাথি অফ প্রি ম্যাচিউরিটি (RETINOPATHY OF PREMATURITY) কাকে বলে?
                             </button>
                         </h2>
-                        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 এটি এক ধরনের PROLIFERATIVE RETINOPATHY বা রেটিনার অসুখ যা সাধারণত সময়ের পূর্বে জন্মগ্রহণ করা শিশুদের হয়, যেখানে নতুন এবং অতিরিক্ত রক্তনালীর জালি তৈরি হয় রেটিনাতে।
                             </div>
@@ -129,11 +129,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse2"  aria-controls="collapse2">
                                 কোন শিশুদের এটি নির্ধারণের পরীক্ষা করা আবশ্যক এবং কাদের ঝুঁকি বেশি?
                             </button>
                         </h2>
-                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+                        <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>যাদের জন্মের সময় ওজন ১৫০০ গ্রামের কম।</li>
@@ -149,11 +149,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading3">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse3"  aria-controls="collapse3">
                                 রেটিনার কি কি পরিবর্তন হয় এই রেটিনোপ্যাথিতে?
                             </button>
                         </h2>
-                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+                        <div id="collapse3" class="accordion-collapse collapse show" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li><strong>STAGE 1 :</strong> এই পর্যায়ে একটি সাদা লাইন, ডিমারকেশন লাইন (Demarcation Line) তৈরি হয় সুস্থ এবং অসুস্থ রেটিনার সংযোগস্থলে অর্থাৎ রক্তনালীর সামান্য অস্বাভাবিক বৃদ্ধি ঘটে, যা সাধারণত চিকিৎসা ছাড়াই ঠিক হয়ে যায়।এতে দীর্ঘমেয়াদি দৃষ্টি সমস্যার ন্যূনতম ঝুঁকি থাকে।</li>
@@ -168,11 +168,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading4">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse4"  aria-controls="collapse4">
                                 ROP এর তীব্রতা, এর অবস্থানের উপর কিভাবে নির্ভর করে?
                             </button>
                         </h2>
-                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+                        <div id="collapse4" class="accordion-collapse collapse show" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 ROP কে রেটিনার অবস্থানের উপর ভিত্তি করে শ্রেণীবদ্ধ করা যায় যাকে ROP ZONE বলা হয়।
                                 <ul>
@@ -186,11 +186,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading5">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse5"  aria-controls="collapse5">
                                 কিভাবে এই রোগ নির্ধারণ সম্ভব?
                             </button>
                         </h2>
-                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+                        <div id="collapse5" class="accordion-collapse collapse show" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 রেটিনার ছবি তুলে (RetCam) অথবা সঠিক পদ্ধতিতে রেটিনা পর্যবেক্ষণ (INDIRECT OPHTHALMOSCOPY) করে। প্রথম পর্যবেক্ষণ শিশুর তিন থেকে চার সপ্তাহ বয়সের মধ্যে করা বাঞ্ছনীয়। প্রাথমিক পরীক্ষা স্বাভাবিক থাকলেও দেরিতে শুরু হওয়া ROP সনাক্ত করার জন্য অথবা ROP অগ্রগতি সঠিক বিচারের জন্য ক্রমাগত ফলোআপের প্রয়োজন।
                             </div>
@@ -199,11 +199,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading6">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse6"  aria-controls="collapse6">
                                 এই রোগের কি কি চিকিৎসা সম্ভব?
                             </button>
                         </h2>
-                        <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
+                        <div id="collapse6" class="accordion-collapse collapse show" aria-labelledby="heading6" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>রেটিনার লেসার চিকিৎসা (RETINAL LASER)</li>
@@ -217,11 +217,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading7">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse7"  aria-controls="collapse7">
                                 Risk Factors
                             </button>
                         </h2>
-                        <div id="collapse7" class="accordion-collapse collapse" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
+                        <div id="collapse7" class="accordion-collapse collapse show" aria-labelledby="heading7" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>Low birthweight (<1500 grams*)</li>
@@ -240,11 +240,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading8">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse8"  aria-controls="collapse8">
                                 STAGES OF RETINOPATHY OF PREMATURITY
                             </button>
                         </h2>
-                        <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
+                        <div id="collapse8" class="accordion-collapse collapse show" aria-labelledby="heading8" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Prior to the development of ROP in the premature infant, vascularization of the retina is "incomplete."
                                 <br><br>
@@ -259,11 +259,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading9">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse9"  aria-controls="collapse9">
                                 Location
                             </button>
                         </h2>
-                        <div id="collapse9" class="accordion-collapse collapse" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
+                        <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 To define the location, 3 concentric zones were established based on the most posterior zone, as the retina may be vascularized to different extents in different regions of the retina (i.e., nasal vs temporal vs superior vs inferior). Since retinal vascular development proceeds from the optic nerve to the ora serrata, the zones are centered on the optic disc.
                                 <br><br>
@@ -276,11 +276,11 @@
 
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading10">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse10"  aria-controls="collapse10">
                                 Management & Follow-Up Intervals
                             </button>
                         </h2>
-                        <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
+                        <div id="collapse10" class="accordion-collapse collapse show" aria-labelledby="heading10" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 Preterm infants meeting screening criteria should have retinal exams performed by ophthalmologists with adequate training in ROP management. There is increasing use of obtaining retinal images by trained personnel or ophthalmologists.
                                 <br><br>

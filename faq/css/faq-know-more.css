@@ -172,3 +172,15 @@
 .bengali-list li {
     margin-bottom: 10px;
 }
+
+.faq-accordion .accordion-button::after{
+    display:none;
+    content:none;
+    pointer-events:none;
+}
+
+.faq-accordion .accordion-button{
+    cursor:default;
+    pointer-events:none;
+    background:#f8f9fa;
+}

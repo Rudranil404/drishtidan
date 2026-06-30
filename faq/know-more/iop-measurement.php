@@ -120,11 +120,11 @@
                     <!-- Question 1 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading1">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <button class="accordion-button collapsed" type="button"    aria-controls="collapse1">
                                 What are the Key Aspects of Non-Contact Tonometers?
                             </button>
                         </h2>
-                        <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqAccordion">
+                        <div id="collapse1"  aria-labelledby="heading1" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>Ideal for high-volume screening in clinics.</li>
@@ -141,11 +141,11 @@
                     <!-- Question 2 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading2">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse2"  aria-controls="collapse2">
                                 How to Perform Non-Contact Tonometry?
                             </button>
                         </h2>
-                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#faqAccordion">
+                        <div id="collapse2"  aria-labelledby="heading2" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>The patient sits at the machine and rests their chin on the padded chin support and forehead against the bar.</li>
@@ -161,11 +161,11 @@
                     <!-- Question 3 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading3">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse3"  aria-controls="collapse3">
                                 চোখের জন্যএনসিটি পরীক্ষাকি?
                             </button>
                         </h2>
-                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqAccordion">
+                        <div id="collapse3"  aria-labelledby="heading3" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 নন-কন্টাক্ট টোনোমিটার (NCT) হলো চোখের চাপ পরীক্ষার একটি উদ্ভাবনী যন্ত্র, যা প্রধানত গ্লুকোমা শনাক্তকরণ এবং পর্যবেক্ষণের জন্য ব্যবহৃত হয় । এটি হলো ইন্ট্রাওকুলার প্রেসার (IOP) পরিমাপের একটি বহুল ব্যবহৃত পদ্ধতি , এবং এটি টপিক্যাল অ্যানেস্থেটিকের প্রয়োজন ছাড়াই গ্যাস্ট্রেক্টমি টোনোমিটার (GAT)-এর অনুরূপ নীতিতে কাজ করে।
                             </div>
@@ -175,11 +175,11 @@
                     <!-- Question 4 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading4">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse4"  aria-controls="collapse4">
                                 নন-কন্টাক্ট টোনোমিটার সুবিধা কি কি?
                             </button>
                         </h2>
-                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqAccordion">
+                        <div id="collapse4"  aria-labelledby="heading4" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>ননকন্টাক্টটোনোমেট্রি:ননকন্টাক্ট (বাএয়ার-পাফ) টোনোমেট্রিতে রোগীর চোখ স্পর্শ করা হয় না।</li>
@@ -194,11 +194,11 @@
                     <!-- Question 5 -->
                     <div class="accordion-item">
                         <h2 class="accordion-header" id="heading5">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <button class="accordion-button collapsed" type="button"  data-bs-target="#collapse5"  aria-controls="collapse5">
                                 পরীক্ষার প্রস্তুতি কিভাবে করা হয় ?
                             </button>
                         </h2>
-                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqAccordion">
+                        <div id="collapse5"  aria-labelledby="heading5" data-bs-parent="#faqAccordion">
                             <div class="accordion-body">
                                 <ul>
                                     <li>এইপরীক্ষারজন্যচোখেরড্রপদিয়েচোখঅসাড় (numb) করারপ্রয়োজনহয়না,কারণএতেসরাসরিচোখেরসাথেকোনোকিছুরস্পর্শলাগেনা।</li>
